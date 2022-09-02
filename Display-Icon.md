@@ -2,16 +2,12 @@ The display icon used in dialogs and notifications can be customized to your lik
 
 ## Custom display icon
 
-__Command Option Example:__
-`
---display-icon=/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns
-`
+__Command Option Example:__  
+`--display-icon=/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns`
 
-__Configuration Profile Example:__
-`
-<key>DisplayIcon</key>
-<string>/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns</string>
-`
+__Configuration Profile Example:__  
+`<key>DisplayIcon</key>
+<string>/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns</string>`
 
 Local path or http(s) URL to an image file that will replace the default System Settings (or System Preferences) icon in `super` dialogs and notifications.
 
@@ -25,13 +21,12 @@ To return the display icon to the default System Settings (or System Preferences
 
 ## Custom display icon size for [IBM Notifier](https://github.com/IBM/mac-ibm-notifications)
 
-__Command Option Example:__ `--icon-size-ibm=128`
+__Command Option Example:__  
+`--icon-size-ibm=128`
 
-__Configuration Profile Example:__
-`
-<key>IconSizeIbm</key>
-<string>128</string>
-`
+__Configuration Profile Example:__  
+`<key>IconSizeIbm</key>
+<string>128</string>`
 
 Size in number of pixels for the alert icon in [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) generated dialogs and notifications.
 
@@ -42,13 +37,12 @@ To return the display icon size to the default use a value of "X":
 
 ## Custom display icon size for `jamfHelper`
 
-__Command Option Example:__ `--icon-size-jamf=128`
+__Command Option Example:__  
+`--icon-size-jamf=128`
 
-__Configuration Profile Example:__
-`
-<key>IconSizeJamf</key>
-<string>128</string>
-`
+__Configuration Profile Example:__  
+`<key>IconSizeJamf</key>
+<string>128</string>`
 
 Size in number of pixels for the alert icon in `jamfHelper` generated dialogs and notifications.
 
