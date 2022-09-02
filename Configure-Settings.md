@@ -8,9 +8,10 @@ The `super` settings file is /Library/Management/super/com.macjutsu.super.plist.
 
 ## Reset local `super` settings
 
-__Command Option Examples:__ `--reset-super` or `-x` or `-X`
+__Command Option Examples:__  
+`--reset-super` or `-x` or `-X`
 
-Delete all locally saved non-credential options, thus returning `super` to it's defaults.
+Delete all locally saved non-credential options, thus returning `super` to its defaults.
 
 Resetting `super` can be especially useful after exploring features and options in test mode. You can also use this option along with `--delete-accounts` to delete any saved update credentials. Lastly, you can use the `--reset-super` option along with the `--skip-updates` option to fully disable any active or deferred `super` update workflows. With this combination of options, the `super` workflow will delete any local `super` settings, kill any existing `super` processes, and delete the `super` LaunchDaemon.
 
@@ -30,5 +31,7 @@ The `super` repository contains a variety of MDM example files:
 * [All `super` options example as a .mobileconfig](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.mobileconfig)
 
 __DO NOT DEPLOY the "all options" examples as is. These examples only templates and you should remove all preference keys that are not required by your deployment.__
+
+# DO NOT DEPLOY the "all options" examples as is. These examples only templates and you should remove all preference keys that are not required by your deployment.
 
 The ".plist" examples will need to be inserted into a Config Profile, whereas the ".mobileconfig" examples are already complete. Consult your vendor-specific MDM documentation for importing custom Configuration Profile settings.
