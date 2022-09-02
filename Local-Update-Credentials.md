@@ -6,11 +6,8 @@ Alternately, for computers (Intel or Apple Silicon) with macOS 11.5 or later, `s
 
 ## Update via existing local account
 
-__Command Options Example:__
-`
---local-account=labadmin
---local-password=ThisIs@Test
-`
+__Command Options Example:__  
+`--local-account=labadmin --local-password=ThisIs@Test`
 
 An existing local (standard or admin) user account name and password with [volume ownership privileges](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e) that can be used to authenticate the local `softwareupdate` command.
 
@@ -18,11 +15,8 @@ These credentials are only validated and saved on Mac computers with Apple Silic
 
 ## Update via local `super` service account
 
-__Command Options Example:__
-`
---local-account=macadmin
---local-password=ThisIs@Test
-`
+__Command Options Example:__  
+`--local-account=macadmin --local-password=ThisIs@Test`
 
 An existing local admin user account name and password with [volume ownership privileges](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e) that can be used to automatically generate a `super` service account to authenticate the local `softwareupdate` command.
 
@@ -54,11 +48,8 @@ You can avoid this dialog by deploying a [Privacy Preferences Policy Control (PP
 
 ## Custom local `super` service account
 
-__Command Options Example:__
-`
---super-account=updateuser
---super-password=ThisIs@Test
-`
+__Command Options Example:__  
+`--super-account=updateuser --super-password=ThisIs@Test`
 
 Specify a custom account name and/or password for the local `super` service account.
 
@@ -70,7 +61,8 @@ These credentials can not be set via a MDM Configuration Profile as doing so wou
 
 ## Delete all update credentials
 
-__Command Option Examples:__ `--delete-accounts` or `-D`
+__Command Option Examples:__  
+`--delete-accounts` or `-D`
 
 Delete all previously saved update credentials.
 
