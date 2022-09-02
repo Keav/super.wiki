@@ -20,7 +20,7 @@ The `--focus-count` deadline count must be met before the `--soft-count` or `--h
 
 You should also consider setting the `--focus-defer` option, otherwise the focus deferment timer is based on the `--default-defer` timer. Detailed documentation regarding deferment timer options can be [found here](https://github.com/Macjutsu/super/wiki/Deferment-Options).
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode), you can simulate being past the maximum focus count deadline by specifying a value of "0": `--focus-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum focus count deadline by specifying a value of "0": `--focus-count=0`
 
 To disable the focus count deadline option use a value of "X": `--focus-count=X`
 
