@@ -47,6 +47,9 @@ The attempt to create a local `super` service account triggers a [privacy author
 
 You can avoid this dialog by deploying a [Privacy Preferences Policy Control (PPPC) MDM Configuration Profile](https://support.apple.com/guide/deployment/privacy-preferences-policy-control-payload-dep38df53c2a). Specifically, you must allow the process that starts `super` the "SystemPolicySysAdminFiles" privilege.
 
+Detailed documentation regarding the deployment of a MDM Configuration Profile that allows Jamf Pro to automatically create the `super` service account can be [found here (https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment).
+
+
 ## Custom local `super` service account
 
 __Command Options Example:__  
