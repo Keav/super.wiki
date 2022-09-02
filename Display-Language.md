@@ -15,7 +15,7 @@ You can customize the display language used by `super` for dialogs and notificat
 	* Notification for encouraging a self update.
 * Most display types have multiple variations for displaying deadline status.
 * The script comment section named "Useful display variables:" documents script parameters that are automatically generated based on the `super` workflow options and status.
-* Due to the rendering variations between [IBM Notifier](https://github.com/IBM/mac*ibm*notifications) and `jamfHelper` there are separate script parameters for each mechanism.
+* Due to the rendering variations between [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and `jamfHelper` there are separate script parameters for each mechanism.
 
 ## Customizing other text items
 
