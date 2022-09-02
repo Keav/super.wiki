@@ -78,4 +78,4 @@ __Command Option Example:__ `--delete-deferrals`
 
 Delete all locally set deferral options, resulting in only the default defer, which is set the via the `$defaultDeferSECONDS` script parameter.
 
-This option can not be set via a MDM Configuration Profile. However, any other deferment options that are specified via a MDM configuration profile will remain in effect. Detailed documentation regarding the deployment of `super` settings via a MDM Configuration Profile can be [found here](https://github.com/Macjutsu/super/wiki/Configure_Settings).
+This option can not be set via a MDM Configuration Profile. However, any other deferment options that are specified via a MDM configuration profile will remain in effect. Detailed documentation regarding the deployment of `super` settings via a MDM Configuration Profile can be [found here](https://github.com/Macjutsu/super/wiki/Configure-Settings).
