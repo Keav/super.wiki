@@ -7,8 +7,8 @@ S.U.P.E.R.M.A.N. (or just `super`) enforces Apple software updates via one of tw
 
 ## Mac computers with Apple Silicon
 
-- Update via `softwareupdate` workflow __requires__ providing `super` with [local update credentials](https://github.com/Macjutsu/super/wiki/Local_Update_Credentials).
-- Update via MDM workflow __requires__ macOS 11.5 or later, [Jamf Pro](https://www.jamf.com/products/jamf-pro/) 10.35 or later, and providing `super` with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials).
+- Update via `softwareupdate` workflow __requires__ providing `super` with [local update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials).
+- Update via MDM workflow __requires__ macOS 11.5 or later, [Jamf Pro](https://www.jamf.com/products/jamf-pro/) 10.35 or later, and providing `super` with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials).
 - __If no update credentials are provided to`super` then system updates can not be enforced on Apple Silicon computers. In this case `super` will prompt the user to update locally.__
 
 __Self update notification__
