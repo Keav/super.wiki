@@ -30,6 +30,6 @@ The `super` repository contains a variety of MDM example files:
 * [All `super` options example as a .plist](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.plist)
 * [All `super` options example as a .mobileconfig](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.mobileconfig)
 
-### DO NOT DEPLOY the "all options" examples as is. These are example templates and you should remove all preference keys that are not required by your deployment.
-
 The ".plist" examples will need to be inserted into a Config Profile, whereas the ".mobileconfig" examples are already complete. Consult your vendor-specific MDM documentation for importing custom Configuration Profile settings.
+
+### DO NOT DEPLOY the "all options" examples as is. These are example templates and you should remove all preference keys that are not required by your deployment.
