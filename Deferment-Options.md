@@ -5,8 +5,8 @@ There are a variety of reasons why `super` may defer the update workflow until a
 __Command Option Example:__ `--default-defer=7200`
 
 __Configuration Profile Example:__  
-`<key>DefaultDefer</key>\n
-<string>7200</string>`
+     <key>DefaultDefer</key>
+     <string>7200</string>
 
 The number of seconds to defer until the next update workflow attempt if a user choses not to update restart.
 
