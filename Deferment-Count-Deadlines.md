@@ -67,7 +67,8 @@ __Hard count deadline notification__
 
 If you also use the `--focus-count` option then it's deadline count must be met before the `--hard-count` deadline counter is started. Also, the `--hard-count` option can not be used along with the `--soft-count` option as logically there can only be one behavior after the maximum number of user deferrals has been met. Finally, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Date-Deadlines) that have passed can override the hard count deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard count deadline by specifying a value of "0": `--hard-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard count deadline by specifying a value of "0":  
+`--hard-count=0`
 
 To disable the hard count deadline option use a value of "X": `--hard-count=X`
 
