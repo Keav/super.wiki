@@ -6,7 +6,7 @@ __Command Option Example:__
 `--default-defer=7200`
 
 __Configuration Profile Example:__  
-`<key>DefaultDefer</key>  
+`<key>DefaultDefer</key>
 <string>7200</string>`
 
 The number of seconds to defer until the next update workflow attempt if a user choses not to update restart.
@@ -22,13 +22,12 @@ To return the default deferment timer to its original setting of 3600 seconds (1
 
 ## Focus deferment timer
 
-__Command Option Example:__ `--focus-defer=7200`
+__Command Option Example:__  
+`--focus-defer=7200`
 
-__Configuration Profile Example:__
-`
-<key>FocusDefer</key>
-<string>7200</string>
-`
+__Configuration Profile Example:__  
+`<key>FocusDefer</key>
+<string>7200</string>`
 
 The number of seconds to defer automatically if the system is in user-enabled Focus/Do Not Disturb or when a process has requested that the display not go to sleep (for example, during an active meeting).
 
@@ -38,13 +37,12 @@ To disable the focus deferment timer option use a value of "X": `--focus-defer=X
 
 ## Menu deferment timer
 
-__Command Option Example:__ `--menu-defer=300,1800,3600,7200`
+__Command Option Example:__  
+`--menu-defer=300,1800,3600,7200`
 
-__Configuration Profile Example:__
-`
-<key>MenuDefer</key>
-<string>300,1800,3600,7200</string>
-`
+__Configuration Profile Example:__  
+`<key>MenuDefer</key>
+<string>300,1800,3600,7200</string>`
 
 Display a deferral time pop-up menu in the non-deadline update restart dialog that allows the user to override the  
 `--default-defer` time.
@@ -59,13 +57,12 @@ To disable menu deferment timer option use a value of "X": `--menu-defer=X`
 
 ## Recheck deferment timer
 
-__Command Option Example:__ `--recheck-defer=86400`
+__Command Option Example:__  
+`--recheck-defer=86400`
 
-__Configuration Profile Example:__
-`
-<key>RecheckDefer</key>
-<string>86400</string>
-`
+__Configuration Profile Example:__  
+`<key>RecheckDefer</key>
+<string>86400</string>`
 
 The number of seconds to defer if no software updates are found. Enabling this option results in `super` acting as a permanent agent that checks for software updates on a regular basis.
 
@@ -75,7 +72,8 @@ To disable recheck deferment timer option use a value of "X": `--recheck-defer=X
 
 ## Delete all deferral timers
 
-__Command Option Example:__ `--delete-deferrals`
+__Command Option Example:__  
+`--delete-deferrals`
 
 Delete all locally set deferral options, resulting in only the default defer, which is set the via the `$defaultDeferSECONDS` script parameter.
 
