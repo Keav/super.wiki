@@ -17,7 +17,8 @@ __Update dialog with a custom icon__
 
 If there is a space in a local path, you must use quotes or the escape ( \ ) character. The custom icon is copied to the path set via the `$cachedICON` script parameter. If the local path or URL can not be found, or the custom display icon option is not set, then the image file set via the `$defaultICON` script parameter is used.
 
-To return the display icon to the default System Settings (or System Preferences) icon use a value of "X": `--display-icon=X`
+To return the display icon to the default System Settings (or System Preferences) icon use a value of "X":  
+`--display-icon=X`
 
 ## Custom display icon size for [IBM Notifier](https://github.com/IBM/mac-ibm-notifications)
 
