@@ -6,13 +6,12 @@ __Count deadline dialog__
 
 ## Focus count deadline
 
-__Command Option Example:__ `--focus-count=5`
+__Command Option Example:__  
+`--focus-count=5`
 
-__Configuration Profile Example:__
-`
-<key>FocusCount</key>
-<string>5</string>
-`
+__Configuration Profile Example:__  
+`<key>FocusCount</key>
+<string>5</string>`
 
 The maximum number of automatic deferrals allowed if the system is in user-enabled Focus/Do Not Disturb or when a process has requested that the display not go to sleep (for example, during an active meeting). Once the focus count deadline has been met, the update restart dialogs always appear even if the user is in Focus/Do Not Disturb.
 
@@ -28,13 +27,12 @@ To disable the focus count deadline option use a value of "X": `--focus-count=X`
 
 ## Soft count deadline
 
-__Command Option Example:__ `--soft-count=5`
+__Command Option Example:__  
+`--soft-count=5`
 
-__Configuration Profile Example:__
-`
-<key>SoftCount</key>
-<string>5</string>
-`
+__Configuration Profile Example:__  
+`<key>SoftCount</key>
+<string>5</string>`
 
 The maximum number of user selected deferrals allowed before showing the soft deadline dialog. The soft deadline is an interactive update restart dialog indicating that no more deferrals are allowed.
 
@@ -51,13 +49,12 @@ To disable the soft count deadline option use a value of "X": `--soft-count=X`
 
 ## Hard count deadline
 
-__Command Option Example:__ `--hard-count=5`
+__Command Option Example:__  
+`--hard-count=5`
 
-__Configuration Profile Example:__
-`
-<key>HardCount</key>
-<string>5</string>
-`
+__Configuration Profile Example:__  
+`<key>HardCount</key>
+<string>5</string>`
 
 The maximum number of user selected deferrals allowed before the computer automatically restarts for updates without asking the user for approval. However, the user is notified that a restart is pending.
 
@@ -74,13 +71,15 @@ To disable the hard count deadline option use a value of "X": `--hard-count=X`
 
 ## Restart all deferral counters
 
-__Command Option Example:__ `--restart-counts`
+__Command Option Example:__  
+`--restart-counts`
 
 Use this option to restart all active defer counters, thus allowing for the maximum number of deferrals again. This option can not be set via a MDM Configuration Profile.
 
 ## Delete all count deadlines
 
-__Command Option Example:__ `--delete-counts`
+__Command Option Example:__  
+`--delete-counts`
 
 Delete all locally set deferment count deadlines, thus returning to the default behavior of an unlimited number of deferrals.
 
