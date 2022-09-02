@@ -67,7 +67,8 @@ __Hard date deadline notification__
 
 ![Hard date deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardDateNotification.png)
 
-At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--focus-date` or `--soft-date` options, the `--hard-date` value must always be the latest in time. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Count-Deadlines) or [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) that have passed can override the hard date deadline.
+At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--focus-date` or `--soft-date` options, the  
+`--hard-date` value must always be the latest in time. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Count-Deadlines) or [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) that have passed can override the hard date deadline.
 
 The date and time display can also be customized via script parameters. Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display-Language).
 
