@@ -10,10 +10,6 @@ by Kevin M. White
 
 S.U.P.E.R.M.A.N. (or just `super`) is an open source script that provides administrators with a comprehensive workflow to encourage and enforce macOS software updates for both Intel and Apple Silicon computers. Deployed via a single script, `super` creates a background agent (aka LaunchDaemon) that ensures macOS software updates are applied with the least user interference possible. Further, `super` can also enforce macOS software updates with options for customizable deferrals and deadlines. In other words, `super` makes the macOS update experience better for both users and administrators alike.
 
-__Version 2.x Compatibility__
-
-There are so many new features in `super` 2.x that any existing scripts, Configuration Profiles, or other workflows designed for `super` 1.x are not compatible with `super` 2.x. Plese review the [change log](https://github.com/Macjutsu/super/blob/main/CHANGELOG.md) and `sudo super --help`!
-
 ## Features and Options
 
 - Fully automated (no user authentication required) macOS software update workflow for both Intel and Apple Silicon computers.
@@ -24,18 +20,18 @@ There are so many new features in `super` 2.x that any existing scripts, Configu
 - A variety of enforcement options including maximum deferral counts, maximum deferral days, and date deadlines.
 - Background agent (LaunchDaemon) works independently of management (MDM) service.
 - Automatic installation of all required items and dependencies.
-- Configurable via interactive command line `super` or MDM [managed preference](All_Managed_Options_com.macjutsu.super.plist).
+- Configurable via interactive command line `super` or MDM Configuration Profile.
 - Substantial validation and logging including both testing and verbose modes.
-- For computers managed via Jamf Pro, automatic inventory and policy check-in as soon as possible after computer restarts.
-- For computers managed via Jamf Pro, option to run policies prior to system update restart.
-- For computers managed via Jamf Pro, option to run policies without Apple software updates and still take advantage of dialogs, notifications, deferrals, and deadline workflows.
+- For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), automatic inventory and policy check-in as soon as possible after computer restarts.
+- For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), option to run policies prior to system update restart.
+- For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), option to run policies without Apple software updates and still take advantage of dialogs, notifications, deferrals, and deadline workflows.
 
 ## Screenshots
 
 __Update dialog with multiple deadlines and pop-up deferral choice__
 
-![Example update dialog](https://github.com/Macjutsu/super/blob/main/Screenshots/Ask.png)
+![Update dialog example](https://github.com/Macjutsu/super/blob/main/Images/UpdateExample.png)
 
 __Restart notification__
 
-![Example restart notification](https://github.com/Macjutsu/super/blob/main/Screenshots/Restart.png)
+![Restart notification example](https://github.com/Macjutsu/super/blob/main/Images/RestartExample.png)
