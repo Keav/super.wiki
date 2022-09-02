@@ -42,7 +42,7 @@ __Soft count deadline dialog__
 
 If you also use the `--focus-count` option then it's deadline count must be met before the `--soft-count` deadline counter is started. Also, the `--soft-count` option can not be used along with the `--hard-count` option as logically there can only be one behavior after the maximum number of user deferrals has been met. Finally, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Date-Deadlines) that have passed can override the soft count deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode), you can simulate being past the maximum soft count deadline by specifying a value of "0": `--soft-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft count deadline by specifying a value of "0": `--soft-count=0`
 
 To disable the soft count deadline option use a value of "X": `--soft-count=X`
 
@@ -64,7 +64,7 @@ __Hard count deadline notification__
 
 If you also use the `--focus-count` option then it's deadline count must be met before the `--hard-count` deadline counter is started. Also, the `--hard-count` option can not be used along with the `--soft-count` option as logically there can only be one behavior after the maximum number of user deferrals has been met. Finally, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Date-Deadlines) that have passed can override the hard count deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode), you can simulate being past the maximum hard count deadline by specifying a value of "0": `--hard-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard count deadline by specifying a value of "0": `--hard-count=0`
 
 To disable the hard count deadline option use a value of "X": `--hard-count=X`
 
@@ -80,4 +80,4 @@ __Command Option Example:__ `--delete-counts`
 
 Delete all locally set deferment count deadlines, thus returning to the default behavior of an unlimited number of deferrals.
 
-This option can not be set via a MDM Configuration Profile. However, any other deferment count deadline options that are specified via a MDM configuration profile will remain in effect. Detailed documentation regarding the deployment of `super` settings via a MDM Configuration Profile can be [found here](https://github.com/Macjutsu/super/wiki/Configure_Settings).
+This option can not be set via a MDM Configuration Profile. However, any other deferment count deadline options that are specified via a MDM configuration profile will remain in effect. Detailed documentation regarding the deployment of `super` settings via a MDM Configuration Profile can be [found here](https://github.com/Macjutsu/super/wiki/Configure-Settings).
