@@ -1,6 +1,6 @@
 The interactive update restart dialogs shown by `super` may be ignored by the user, thus preventing the update workflow from continuing. To help cope with users who ignore `super` messaging you can set a display dialog timeout and/or a display dialog timer.
 
-There are also two display mechanisms supported by `super`; [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and `jamfHelper` via computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/). Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display_Language).
+There are also two display mechanisms supported by `super`; [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) and `jamfHelper` via computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/). Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display-Language).
 
 ## Display dialog timeout
 
@@ -54,6 +54,6 @@ __Configuration Profile Example:__
 
 For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), prefer using `jamfHelper` over [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications.
 
-This can be helpful when using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode) to simulate how update dialogs and notifications will appear on systems that don't have [IBM Notifier](https://github.com/IBM/mac-ibm-notifications). Older systems (macOS 10.14 and earlier) are not compatible with [IBM Notifier](https://github.com/IBM/mac-ibm-notifications). Network issues can also prevent `super` from being able to automatically install a valid copy of [IBM Notifier](https://github.com/IBM/mac-ibm-notifications).
+This can be helpful when using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode) to simulate how update dialogs and notifications will appear on systems that don't have [IBM Notifier](https://github.com/IBM/mac-ibm-notifications). Older systems (macOS 10.14 and earlier) are not compatible with [IBM Notifier](https://github.com/IBM/mac-ibm-notifications). Network issues can also prevent `super` from being able to automatically install a valid copy of [IBM Notifier](https://github.com/IBM/mac-ibm-notifications).
 
 To return to the default behavior of using [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications use  `--no-prefer-jamf` or just `-j`.
