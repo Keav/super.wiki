@@ -3,7 +3,7 @@ S.U.P.E.R.M.A.N. (or just `super`) enforces Apple software updates via one of tw
 ## Mac computers with Intel
 
 - Update via `softwareupdate` workflow validated on macOS 10.14 and later. Earlier versions of macOS may work, but have not been validated.
-- Update via MDM workflow requires macOS 11.5 or later, Jamf Pro 10.35 or later, and providing `super` with with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf_Pro_API_Credentials).
+- Update via MDM workflow requires macOS 11.5 or later, Jamf Pro 10.35 or later, and providing `super` with with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials).
 
 ## Mac computers with Apple Silicon
 
