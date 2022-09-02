@@ -37,7 +37,8 @@ Size in number of pixels for the alert icon in [IBM Notifier](https://github.com
 
 This overrides the default [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) display icon size which is set to 96 pixels via the `$ibmNotifierIconSIZE` script parameter. Any size less than 32 pixels or more than 150 pixels is rounded accordingly.
 
-To return the display icon size to the default use a value of "X": `--icon-size-ibm=X`
+To return the display icon size to the default use a value of "X":  
+`--icon-size-ibm=X`
 
 ## Custom display icon size for `jamfHelper`
 
