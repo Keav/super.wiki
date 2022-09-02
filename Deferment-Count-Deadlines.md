@@ -44,7 +44,8 @@ __Soft count deadline dialog__
 
 If you also use the `--focus-count` option then it's deadline count must be met before the `--soft-count` deadline counter is started. Also, the `--soft-count` option can not be used along with the `--hard-count` option as logically there can only be one behavior after the maximum number of user deferrals has been met. Finally, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Date-Deadlines) that have passed can override the soft count deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft count deadline by specifying a value of "0": `--soft-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft count deadline by specifying a value of "0":  
+`--soft-count=0`
 
 To disable the soft count deadline option use a value of "X": `--soft-count=X`
 
