@@ -18,7 +18,8 @@ __Update dialog with defer button__
 
 This deferral time is also used in cases when a required service is temporarily unavailable (for example, network or MDM connectivity issues). Using this option overrides the default deferral time which is set to 3600 seconds (1 hour) via the `$defaultDeferSECONDS` script parameter. Also see the `--menu-defer` option to display a pop-up menu allowing the user to select an alternate deferral time. Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
-To return the default deferment timer to its original setting of 3600 seconds (1 hour) use a value of "X": `--default-defer=X`
+To return the default deferment timer to its original setting of 3600 seconds (1 hour) use a value of "X":  
+`--default-defer=X`
 
 ## Focus deferment timer
 
