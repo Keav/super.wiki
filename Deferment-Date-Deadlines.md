@@ -20,7 +20,7 @@ At a minimum, you must always specify "year-month-day". Hours are represented by
 
 You should also consider setting the `--focus-defer` option, otherwise the focus deferment timer is based on the `--default-defer` timer. Detailed documentation regarding deferment timer options can be [found here](https://github.com/Macjutsu/super/wiki/Deferment-Options).
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode), you can simulate being past the focus date deadline by using a date and time value in the past: `--focus-date=2020-01-01`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the focus date deadline by using a date and time value in the past: `--focus-date=2020-01-01`
 
 To disable the focus date deadline option use a value of "X": `--focus-date=X`
 
@@ -42,9 +42,9 @@ __Soft date deadline dialog__
 
 At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--focus-date` or `--hard-date` options, logically the `--soft-date` value must always be after the `--focus-date` in time but before the `--hard-date` in time. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Count-Deadlines) or [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) that have passed can override the soft date deadline.
 
-The date and time display can also be customized via script parameters. Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display_Language).
+The date and time display can also be customized via script parameters. Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display-Language).
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode), you can simulate being past the soft date deadline by using a date and time value in the past: `--soft-date=2020-01-03`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the soft date deadline by using a date and time value in the past: `--soft-date=2020-01-03`
 
 To disable the soft date deadline option use a value of "X": `--soft-date=X`
 
@@ -66,9 +66,9 @@ __Hard date deadline notification__
 
 At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--focus-date` or `--soft-date` options, the `--hard-date` value must always be the latest in time. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Count-Deadlines) or [days deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines) that have passed can override the hard date deadline.
 
-The date and time display can also be customized via script parameters. Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display_Language).
+The date and time display can also be customized via script parameters. Detailed documentation regarding customizing the display language can be [found here](https://github.com/Macjutsu/super/wiki/Display-Language).
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test_Mode), you can simulate being past the hard date deadline by using a date and time value in the past: `--hard-date=2020-01-07`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the hard date deadline by using a date and time value in the past: `--hard-date=2020-01-07`
 
 To disable the hard date deadline option use a value of "X": `--hard-date=X`
 
@@ -78,4 +78,4 @@ __Command Option Example:__ `--delete-dates`
 
 Delete all locally set date deadlines, thus returning to the default of no date deadline for deferrals.
 
-This option can not be set via a MDM Configuration Profile. However, any other deferment date deadline options that are specified via a MDM configuration profile will remain in effect. Detailed documentation regarding the deployment of `super` settings via a MDM Configuration Profile can be [found here](https://github.com/Macjutsu/super/wiki/Configure_Settings).
+This option can not be set via a MDM Configuration Profile. However, any other deferment date deadline options that are specified via a MDM configuration profile will remain in effect. Detailed documentation regarding the deployment of `super` settings via a MDM Configuration Profile can be [found here](https://github.com/Macjutsu/super/wiki/Configure-Settings).
