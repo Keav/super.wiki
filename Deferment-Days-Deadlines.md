@@ -6,13 +6,12 @@ __Days deadline dialog__
 
 ## Focus days deadline
 
-__Command Option Example:__ `--focus-days=3`
+__Command Option Example:__  
+`--focus-days=3`
 
-__Configuration Profile Example:__
-`
-<key>FocusDays</key>
-<string>3</string>
-`
+__Configuration Profile Example:__  
+`<key>FocusDays</key>
+<string>3</string>`
 
 The maximum number of days that automatic deferrals are allowed if the system is in user-enabled Focus/Do Not Disturb or when a process has requested that the display not go to sleep (for example, during an active meeting). After the focus days deadline has passed, the update restart dialogs always appear even if the user is in Focus/Do Not Disturb.
 
@@ -28,13 +27,12 @@ To disable the focus days deadline option use a value of "X": `--focus-days=X`
 
 ## Soft days deadline
 
-__Command Option Example:__ `--soft-days=5`
+__Command Option Example:__  
+`--soft-days=5`
 
-__Configuration Profile Example:__
-`
-<key>SoftDays</key>
-<string>5</string>
-`
+__Configuration Profile Example:__  
+`<key>SoftDays</key>
+<string>5</string>`
 
 The maximum number of deferral days allowed before showing the soft deadline dialog. The soft deadline is an interactive update restart dialog indicating that no more deferrals are allowed.
 
@@ -51,13 +49,12 @@ To disable the soft days deadline option use a value of "X": `--soft-days=X`
 
 ## Hard days deadline
 
-__Command Option Example:__ `--hard-days=7`
+__Command Option Example:__  
+`--hard-days=7`
 
-__Configuration Profile Example:__
-`
-<key>HardDays</key>
-<string>7</string>
-`
+__Configuration Profile Example:__  
+`<key>HardDays</key>
+<string>7</string>`
 
 The maximum number of days allowed before before the computer automatically restarts for updates without asking the user for approval. However, the user is notified that a restart is pending.
 
@@ -74,13 +71,12 @@ To disable the hard days deadline option use a value of "X": `--hard-days=X`
 
 ## Manual zero day override
 
-__Command Option Example:__ `--zero-day=2022-09-01:12:00`
+__Command Option Example:__  
+`--zero-day=2022-09-01:12:00`
 
-__Configuration Profile Example:__
-`
-<key>ZeroDay</key>
-<string>2022-09-01:12:00</string>
-`
+__Configuration Profile Example:__  
+`<key>ZeroDay</key>
+<string>2022-09-01:12:00</string>`
 
 Instead of having the days deadline counter automatically select the day zero date, this option sets a specific date and time as day zero. Note that you need to manually update this value every time you want to set a new day zero.
 
@@ -88,7 +84,8 @@ To return the default of an automatically selected zero day use a value of "X": 
 
 ## Restart all deferral days counters
 
-__Command Option Example:__ `--restart-days`
+__Command Option Example:__  
+`--restart-days`
 
 Use this option to restart the automatically selected zero day date and time, thus allowing for the maximum number of days allowed for deferral again. This option can not be set via a MDM Configuration Profile.
 
@@ -96,7 +93,8 @@ If you also use the manual `--zero-day` option to override the automatically sel
 
 ## Delete all days deadlines
 
-__Command Option Example:__ `--delete-days`
+__Command Option Example:__  
+`--delete-days`
 
 Delete all locally set maximum days deadlines and manual day zero date, thus returning to the default of an unlimited number of days allowed for deferrals.
 
