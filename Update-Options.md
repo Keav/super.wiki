@@ -2,13 +2,12 @@ The default `super` workflow attempts to install all available Apple software up
 
 ## Run Jamf Pro Policies
 
-__Command Option Example:__ `--policy-triggers=Trigger1,Trigger2,Trigger3`
+__Command Option Example:__  
+`--policy-triggers=Trigger1,Trigger2,Trigger3`
 
-__Configuration Profile Example:__
-`
-<key>PolicyTriggers</key>
-<string>Trigger1,Trigger2,Trigger3</string>
-`
+__Configuration Profile Example:__  
+`<key>PolicyTriggers</key>
+<string>Trigger1,Trigger2,Trigger3</string>`
 
 The `super` workflow can run one or more Jamf Pro Policy Triggers that are comma separated with no spaces. If there is a space in any of the Policy Trigger names, you must use quotes or the escape ( \ ) character.
 
@@ -22,15 +21,15 @@ To disable the Jamf Pro Policies option use a value of "X": `--policy-triggers=X
 
 ## Skip Apple software updates
 
-__Command Option Examples:__ `--skip-updates` or `-S`
+__Command Option Examples:__  
+`--skip-updates` or `-S`
 
-__Command Option Disable Examples:__ `--no-skip-updates` or `-s`
+__Command Option Disable Examples:__  
+`--no-skip-updates` or `-s`
 
-__Configuration Profile Example:__
-`
-<key>SkipUpdates</key>
-<true/>
-`
+__Configuration Profile Example:__  
+`<key>SkipUpdates</key>
+<true/>`
 
 Skip checking for, downloading, or installing any Apple software updates, even if they are available.
 
@@ -42,18 +41,18 @@ To resume checking Apple software updates in `super` workflows a value of "X": `
 
 ## Force system restart
 
-__Command Option Examples:__ `--force-restart` or `-F`
+__Command Option Examples:__  
+`--force-restart` or `-F`
 
-__Command Option Disable Examples:__ `--no-force-restart` or `-f`
+__Command Option Disable Examples:__  
+`--no-force-restart` or `-f`
 
-__Configuration Profile Example:__
-`
-<key>ForceRestart</key>
-<true/>
-`
+__Configuration Profile Example:__  
+`<key>ForceRestart</key>
+<true/>`
 
 The `super` workflow performs a system restart even if there are no restart-required Apple software updates available.
 
 This option is especially useful when used along with `--test-mode` or if no restart required system updates are available but you still want to force a system restart. Detailed documentation regarding `--test-mode` can be [found here](https://github.com/Macjutsu/super/wiki/Test_Mode).
 
-To disable a forced restart by `super` use a value of "X": `--policy-triggers=X`
+To disable a forced restart by `super` use `--no-force-restart` or `-f`.
