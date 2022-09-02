@@ -56,4 +56,5 @@ For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), pr
 
 This can be helpful when using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode) to simulate how update dialogs and notifications will appear on systems that don't have [IBM Notifier](https://github.com/IBM/mac-ibm-notifications). Older systems (macOS 10.14 and earlier) are not compatible with [IBM Notifier](https://github.com/IBM/mac-ibm-notifications). Network issues can also prevent `super` from being able to automatically install a valid copy of [IBM Notifier](https://github.com/IBM/mac-ibm-notifications).
 
-To return to the default behavior of using [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications use  `--no-prefer-jamf` or just `-j`.
+To return to the default behavior of using [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications use  `--no-prefer-jamf` or just 
+`-j`.
