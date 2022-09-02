@@ -36,7 +36,8 @@ As a default behavior, the automatically generated local `super` service account
 * Hidden in login window or Users & Groups preferences
 * If FileVault is enabled, this account is visible at startup and can unlock the drive
 
-You can customize the local `super` service account name, full name, and password via the `--super-account` and `--super-password` options as documented later on this page.
+You can customize the local `super` service account name, full name, and password via the `--super-account` and  
+`--super-password` options as documented later on this page.
 
 The [volume ownership privileges](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e) required for the local `super` service account also makes the account visible at the FileVault startup screen. That being said, even though this account can unlock the FileVault drive it can not log into the computer either locally or remotely.
 
@@ -53,7 +54,8 @@ __Command Options Example:__
 
 Specify a custom account name and/or password for the local `super` service account.
 
-To create or modify the local `super` service account you must also provide appropriate admin credentials per the `--admin-account` and `--admin-password` options as documented previously on this page.
+To create or modify the local `super` service account you must also provide appropriate admin credentials per the  
+`--admin-account` and `--admin-password` options as documented previously on this page.
 
 Using the `--super-account` option overrides both the default service account name and full name for the local `super` service account. The `--super-password` option only overrides the default generated (via `uuidgen`) local `super` service account password.
 
