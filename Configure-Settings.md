@@ -32,6 +32,6 @@ The `super` repository contains a variety of MDM example files:
 
 __DO NOT DEPLOY the "all options" examples as is. These examples only templates and you should remove all preference keys that are not required by your deployment.__
 
-# DO NOT DEPLOY the "all options" examples as is. These examples only templates and you should remove all preference keys that are not required by your deployment.
+### DO NOT DEPLOY the "all options" examples as is. These examples only templates and you should remove all preference keys that are not required by your deployment.
 
 The ".plist" examples will need to be inserted into a Config Profile, whereas the ".mobileconfig" examples are already complete. Consult your vendor-specific MDM documentation for importing custom Configuration Profile settings.
