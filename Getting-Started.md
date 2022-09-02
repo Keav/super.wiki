@@ -4,7 +4,8 @@ The best way to get started with S.U.P.E.R.M.A.N. (or just `super`) is to use it
 
 1. Download the latest version `super` [from here](https://github.com/Macjutsu/super/blob/main/super), or an older version from the [releases page](https://github.com/Macjutsu/super/releases).
 2. Give the `super` download appropriate execute permissions: `sudo chmod a+x ~/Downloads/super`
-3. Run `super` with root permissions. If you only want `super` to install then use the `--usage` option: `sudo ~/Downloads/super --usage`
+3. Run `super` with root permissions. If you only want `super` to install then use the `--usage` option:  
+`sudo ~/Downloads/super --usage`
 4. The `super` script automatically installs itself (and various other accoutrements) anytime it's ran from outside its working folder /Library/Management/super/.
 5. After installation, `super` can be run from the command line (Terminal.app) with simply: `sudo super`
 
