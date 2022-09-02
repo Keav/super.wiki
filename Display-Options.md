@@ -4,13 +4,12 @@ There are also two display mechanisms supported by `super`; [IBM Notifier](https
 
 ## Display dialog timeout
 
-__Command Option Example:__ `--display-timeout=600`
+__Command Option Example:__  
+`--display-timeout=600`
 
-__Configuration Profile Example:__
-`
-<key>DisplayTimeout</key>
-<string>600</string>
-`
+__Configuration Profile Example:__  
+`<key>DisplayTimeout</key>
+<string>600</string>`
 
 Sets an automatic timeout for interactive update restart dialogs in seconds. The countdown of the timeout is displayed in the update restart dialog.
 
@@ -26,13 +25,12 @@ To disable the display dialog timeout option use a value of "X": `--display-time
 
 ## Display dialog redraw
 
-__Command Option Example:__ `--display-redraw=60`
+__Command Option Example:__  
+`--display-redraw=60`
 
-__Configuration Profile Example:__
-`
-<key>DisplayRedraw</key>
-<string>60</string>
-`
+__Configuration Profile Example:__  
+`<key>DisplayRedraw</key>
+<string>60</string>`
 
 If a user choses to ignore an interactive update restart dialog (for example, they moved it offscreen) this specifies the number of seconds to wait before closing and then reopening the dialog, thus redrawing it back to it's original open position.
 
@@ -42,15 +40,15 @@ To disable the display redraw option use a value of "X": `--display-redraw=X`
 
 ## Prefer `jamfHelper` dialogs and notifications
 
-__Command Option Examples:__ `--prefer-jamf` or `-J`
+__Command Option Examples:__  
+`--prefer-jamf` or `-J`
 
-__Command Option Disable Examples:__ `--no-prefer-jamf` or `-j`
+__Command Option Disable Examples:__  
+`--no-prefer-jamf` or `-j`
 
-__Configuration Profile Example:__
-`
-<key>PreferJamf</key>
-<true/>
-`
+__Configuration Profile Example:__  
+`<key>PreferJamf</key>
+<true/>`
 
 For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), prefer using `jamfHelper` over [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications.
 
