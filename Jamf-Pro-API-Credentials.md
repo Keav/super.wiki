@@ -8,11 +8,8 @@ __If you are aware of another MDM service that can push macOS software update co
 
 ## Update via Jamf Pro API credentials
 
-__Command Options Example:__
-`
---jamf-account=superapi
---jamf-password=ThisIs@Test
-`
+__Command Options Example:__  
+`--jamf-account=superapi --jamf-password=ThisIs@Test`
 
 A Jamf Pro user account name and password with appropriate privileges to create macOS software update MDM push commands.
 
@@ -36,17 +33,16 @@ You can significantly reduce the security risk of the Jamf Pro API account by av
 
 The "Computers Read" Jamf Pro privilege is only required by `super` to collect the computer's Jamf Pro ID. However, this requirement can also be fulfilled with a MDM Configuration Profile. In other words, you don't have to grant the "Computers Read" privileges to the Jamf Pro API account used by `super` if you also deploy a `super` MDM Configuration Profile that contains the following XML keys:
 
-__Configuration Profile Example:__
-`
-<key>JamfProID</key>
-<string>$JSSID</string>
-`
+__Configuration Profile Example:__  
+`<key>JamfProID</key>
+<string>$JSSID</string>`
 
 Detailed documentation regarding the deployment of `super` settings via Jamf Pro can be [found here](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment).
 
 ## Delete all update credentials
 
-__Command Option Examples:__ `--delete-accounts` or `-D`
+__Command Option Examples:__  
+`--delete-accounts` or `-D`
 
 Delete all previously saved update credentials.
 
