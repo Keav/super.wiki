@@ -37,7 +37,7 @@ This option can also be used along with the `--policy-triggers` and/or `--force-
 
 Lastly, you can use the `--skip-updates` option along with the `--reset-super`option to fully disable any active or deferred `super` update workflows. With this combination of options, the `super` workflow will delete any local `super` settings, kill any existing `super` processes, and delete the `super` LaunchDaemon.
 
-To resume checking Apple software updates in `super` workflows a value of "X": `--policy-triggers=X`
+To resume checking Apple software updates in `super` workflows use `--no-skip-updates` or `-s`.
 
 ## Force system restart
 
