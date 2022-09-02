@@ -20,10 +20,10 @@ __Test Mode via Terminal__
 
 ![Test Mode via Terminal](https://github.com/Macjutsu/super/blob/main/Images/TestModeTerminal.png)
 
-Detailed documentation regarding the `--test-mode` option can be [found here](https://github.com/Macjutsu/super/wiki/Test_Mode).
+Detailed documentation regarding the `--test-mode` option can be [found here](https://github.com/Macjutsu/super/wiki/Test-Mode).
 
 ## Configure `super` settings
 
 When `super` is running it maintains a settings file similar to a regular application. This means that many `super` options passed in via command line or script are automatically saved the first time you use them. For example, you only need to use the `--test-mode` option once. After that, every time you run `super` it remains in test mode until you disable it. To disable test mode you use the `--no-test-mode` option.
 
-Detailed documentation regarding the deployment of `super` settings can be [found here](https://github.com/Macjutsu/super/wiki/Configure_Settings).
+Detailed documentation regarding the deployment of `super` settings can be [found here](https://github.com/Macjutsu/super/wiki/Configure-Settings).
