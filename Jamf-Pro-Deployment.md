@@ -44,6 +44,7 @@ Here are a few tips to get the most of `super` when deploying via Jamf Pro:
 
 * You can have a Jamf Pro Policy run `super` on a regular schedule or you can use the `--recheck-defer` option in `super`, or you can use a combination of both methods.
 
-* To only install `super` locally (and not start any updates) via Jamf Pro Policy, use the `--skip-updates` option in the Policy Script Parameters. Then when you are ready to start the `super` update workflow change the option to `--no-skip-updates` and have the Policy run again.
+* To only install `super` locally (and not start any updates) via Jamf Pro Policy, use the `--skip-updates` option in the Policy Script Parameters. Then when you are ready to start the `super` update workflow change the option to  
+`--no-skip-updates` and have the Policy run again.
 
 * If you deploy most of your `super` settings via Config Profile, consider also using the `--reset-super` option in the Script Parameters to clear any locally cached `super` options.
