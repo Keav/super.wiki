@@ -47,7 +47,8 @@ __Configuration Profile Example:__
 <string>300,1800,3600,7200</string>
 `
 
-Display a deferral time pop-up menu in the non-deadline update restart dialog that allows the user to override the `--default-defer` time.
+Display a deferral time pop-up menu in the non-deadline update restart dialog that allows the user to override the  
+`--default-defer` time.
 
 __Update dialog with pop-up deferral menu__
 
