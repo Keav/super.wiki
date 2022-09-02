@@ -6,7 +6,7 @@ While many of the `super` options can be deployed via a Configuration Profile, s
 
 __Configuration Profile payload for `super` options__
 
-If there are specific `super` options you plan to set permanently then you should consider deploying these settings via a MDM configuration profile. Detailed documentation regarding the deployment of `super` settings can be [found here](https://github.com/Macjutsu/super/wiki/Configure_Settings).
+If there are specific `super` options you plan to set permanently then you should consider deploying these settings via a MDM configuration profile. Detailed documentation regarding the deployment of `super` settings can be [found here](https://github.com/Macjutsu/super/wiki/Configure-Settings).
 
 ![Custom Configuration Profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/JamfProCustomConfigProfile.png)
 
