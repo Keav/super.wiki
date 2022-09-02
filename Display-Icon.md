@@ -29,9 +29,9 @@ __Configuration Profile Example:__
 `<key>IconSizeIbm</key>
 <string>128</string>`
 
-Size in number of pixels for the alert icon in [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) generated dialogs and notifications.
+Size in number of pixels for the alert icon in IBM Notifier generated dialogs and notifications.
 
-This overrides the default [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) display icon size which is set to 96 pixels via the `$ibmNotifierIconSIZE` script parameter. Any size less than 32 pixels or more than 150 pixels is rounded accordingly.
+This overrides the default IBM Notifier display icon size which is set to 96 pixels via the `$ibmNotifierIconSIZE` script parameter. Any size less than 32 pixels or more than 150 pixels is rounded accordingly.
 
 To return the display icon size to the default use a value of "X": `--icon-size-ibm=X`
 
