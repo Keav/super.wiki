@@ -23,9 +23,9 @@ S.U.P.E.R.M.A.N. (or just `super`) is an open source script that provides admini
 * Configurable using interactive command line `super` or a configuration profile.
 * Substantial validation and logging including both testing and verbose modes.
 * For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/):
-     * Automatic inventory and policy check-in as soon as possible after computer restarts.
-     * Option to run policies prior to system update restart.
-     * Option to run policies without Apple software updates and still take advantage of dialogs, notifications, deferrals, and deadline workflows.
+  * Automatic inventory and policy check-in as soon as possible after computer restarts.
+  * Option to run policies prior to system update restart.
+  * Option to run policies without Apple software updates and still take advantage of dialogs, notifications, deferrals, and deadline workflows.
 
 ## Screenshots
 
