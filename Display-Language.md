@@ -21,7 +21,7 @@ You can customize the display language used by `super` for dialogs and notificat
 
 There are a variety of other script parameters that affect language outside of the `setDisplayLanuage()` script function that you may find it useful to modify.
 
-* In the setDefaults() script function you will find:
+* In the `setDefaults()` script function you will find:
 	* All the default file names and folder paths used by `super`.
 	* The date and time formats used in text for dialogs, notifications, and logging.
 	* Variables for the system version and architecture.
