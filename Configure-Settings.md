@@ -23,6 +23,8 @@ If there are specific `super` options you plan to set permanently then you shoul
 
 The MDM Configuration Profile specification allows for custom settings deployed via application specific preference domains. In the case of `super`, the preference domain is `com.macjutsu.super`. Throughout this Wiki you'll find "Configuration Profile Examples" detailing the option-specific keys to be used in the `super` MDM Configuration Profile.
 
+### DO NOT DEPLOY the "all options" examples as is. These are example templates and you should remove all preference keys that are not required by your deployment.
+
 The `super` repository contains a variety of MDM example files:
 
 * [Jamf Pro ID only example as a .plist](https://github.com/Macjutsu/super/blob/main/Example-MDM/Jamf-Pro-ID-Only-Example-com.macjutsu.super.plist)
@@ -31,5 +33,3 @@ The `super` repository contains a variety of MDM example files:
 * [All `super` options example as a .mobileconfig](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.mobileconfig)
 
 The ".plist" examples will need to be inserted into a Config Profile, whereas the ".mobileconfig" examples are already complete. Consult your vendor-specific MDM documentation for importing custom Configuration Profile settings.
-
-### DO NOT DEPLOY the "all options" examples as is. These are example templates and you should remove all preference keys that are not required by your deployment.
