@@ -36,7 +36,7 @@ __Jamf Pro Policy__
 
 ![Jamf Pro Policy](https://github.com/Macjutsu/super/blob/main/Images/JamfProPolicy.png)
 
-__Jamf Pro Policy tips and tricks__
+## Jamf Pro Deployment Tips and Tricks
 
 Here are a few tips to get the most of `super` when deploying via Jamf Pro:
 
