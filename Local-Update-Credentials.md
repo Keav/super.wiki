@@ -7,22 +7,32 @@ Alternately, for computers (Intel or Apple Silicon) with macOS 11.5 or later, `s
 ## Update via existing local account
 
 __Command Options Example:__  
-`--local-account=labadmin --local-password=ThisIs@Test`
+`--local-account='labadmin' --local-password='ThisIs@Test'`
 
 An existing local (standard or admin) user account name and password with [volume ownership privileges](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e) that can be used to authenticate the local `softwareupdate` command.
 
 These credentials are only validated and saved on Mac computers with Apple Silicon. Also, these credentials can not be set via a MDM Configuration Profile as doing so would make them visible to any macOS user. However, these credentials are stored in the System keychain which can be viewed by any local admin user.
 
+When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.__
+
+__Jamf Pro Policy Script Parameters Example:__
+`--local-account=labadmin --local-password=ThisIs@Test'
+
 ## Update via local `super` service account
 
 __Command Options Example:__  
-`--local-account=macadmin --local-password=ThisIs@Test`
+`--admin-account='macadmin' --admin-password='ThisIs@Test'`
 
 An existing local admin user account name and password with [volume ownership privileges](https://support.apple.com/guide/deployment/use-secure-and-bootstrap-tokens-dep24dbdcf9e) that can be used to automatically generate a `super` service account to authenticate the local `softwareupdate` command.
 
 These credentials are only used temporarily for the creation of a local `super` service account on Mac computers with Apple Silicon. In other words, these credentials are not saved to the computer.
 
 These credentials can not be set via a MDM Configuration Profile as doing so would make them visible to any macOS user. However, the credentials for the resulting local `super` service account are stored in the System keychain which can be viewed by any local admin user.
+
+When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.__
+
+__Jamf Pro Policy Script Parameters Example:__
+`--admin-account=macadmin --admin-password=ThisIs@Test'
 
 ### Local `super` service account details
 
@@ -53,7 +63,7 @@ Detailed documentation regarding the deployment of a MDM Configuration Profile t
 ## Custom local `super` service account
 
 __Command Options Example:__  
-`--super-account=updateuser --super-password=ThisIs@Test`
+`--super-account='updateuser' --super-password='ThisIs@Test'`
 
 Specify a custom account name and/or password for the local `super` service account.
 
@@ -63,6 +73,11 @@ To create or modify the local `super` service account you must also provide appr
 Using the `--super-account` option overrides both the default service account name and full name for the local `super` service account. The `--super-password` option only overrides the default generated (via `uuidgen`) local `super` service account password.
 
 These credentials can not be set via a MDM Configuration Profile as doing so would make them visible to any macOS user. However, the credentials for the resulting local `super` service account are stored in the System keychain which can be viewed by any local admin user.
+
+When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.__
+
+__Jamf Pro Policy Script Parameters Example:__
+`--super-account=updateuser --super-password=ThisIs@Test'
 
 ## Delete all update credentials
 
