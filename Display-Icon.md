@@ -15,7 +15,7 @@ __Update dialog with a custom icon__
 
 ![Update dialog with a custom icon](https://github.com/Macjutsu/super/blob/main/Images/DisplayIcon.png)
 
-If there is a space in a local path, you must use quotes or the escape ( \ ) character. The custom icon is copied to the path set via the `$cachedICON` script parameter. If the local path or URL can not be found, or the custom display icon option is not set, then the image file set via the `$defaultICON` script parameter is used.
+If there is a space in a local path, you must use quotes or the escape `\` character. The custom icon is copied to the path set via the `$cachedICON` script parameter. If the local path or URL can not be found, or the custom display icon option is not set, then the image file set via the `$defaultICON` script parameter is used.
 
 To return the display icon to the default System Settings (or System Preferences) icon use a value of "X":  
 `--display-icon=X`
