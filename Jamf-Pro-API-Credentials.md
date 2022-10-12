@@ -15,7 +15,7 @@ A Jamf Pro user account name and password with appropriate privileges to create 
 
 These credentials can not be set via a MDM Configuration Profile as doing so would make them visible to any macOS user. However, these credentials are stored in the System keychain which can be viewed by any local admin user.
 
-When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a Jamf Pro Policy with Script Parameters __do not use single quotes.__
+When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment) do not use single quotes.__
 
 __Jamf Pro Policy Script Parameters Example:__  
 `--jamf-account=superapi --jamf-password=ThisIs@Test`
