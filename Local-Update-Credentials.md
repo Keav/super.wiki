@@ -15,8 +15,8 @@ These credentials are only validated and saved on Mac computers with Apple Silic
 
 When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.__
 
-__Jamf Pro Policy Script Parameters Example:__
-`--local-account=labadmin --local-password=ThisIs@Test'`
+__Jamf Pro Policy Script Parameters Example:__  
+`--local-account=labadmin --local-password=ThisIs@Test`
 
 ## Update via local `super` service account
 
@@ -31,8 +31,8 @@ These credentials can not be set via a MDM Configuration Profile as doing so wou
 
 When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.__
 
-__Jamf Pro Policy Script Parameters Example:__
-`--admin-account=macadmin --admin-password=ThisIs@Test'`
+__Jamf Pro Policy Script Parameters Example:__  
+`--admin-account=macadmin --admin-password=ThisIs@Test`
 
 ### Local `super` service account details
 
@@ -76,8 +76,8 @@ These credentials can not be set via a MDM Configuration Profile as doing so wou
 
 When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. __However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.__
 
-__Jamf Pro Policy Script Parameters Example:__
-`--super-account=updateuser --super-password=ThisIs@Test'`
+__Jamf Pro Policy Script Parameters Example:__  
+`--super-account=updateuser --super-password=ThisIs@Test`
 
 ## Delete all update credentials
 
