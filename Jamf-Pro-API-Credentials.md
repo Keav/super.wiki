@@ -9,11 +9,16 @@ __If you are aware of another MDM service that can push macOS software update co
 ## Update via Jamf Pro API credentials
 
 __Command Options Example:__  
-`--jamf-account=superapi --jamf-password=ThisIs@Test`
+`--jamf-account='superapi' --jamf-password='ThisIs@Test'`
 
 A Jamf Pro user account name and password with appropriate privileges to create macOS software update MDM push commands.
 
 These credentials can not be set via a MDM Configuration Profile as doing so would make them visible to any macOS user. However, these credentials are stored in the System keychain which can be viewed by any local admin user.
+
+When deploying `super` using the command line, if either the account name or password use any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using Jamf Pro Policy Script Parameters do not use single quotes.
+
+__Jamf Pro Policy Script Parameters Example:__  
+`--jamf-account=superapi --jamf-password=ThisIs@Test`
 
 ### Jamf Pro API account privileges
 
