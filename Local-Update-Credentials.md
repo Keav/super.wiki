@@ -2,7 +2,9 @@ __Even with root privileges `super` can not enforce software updates on Mac comp
 
 For Mac Computers with Apple Silicon `super` supports a local software update workflow via the `softwareupdate` command. However, this method requires access to local update credentials for Mac computers with Apple Silicon. (Mac computers with Intel do not require additional local software update credentials.) To facilitate this update credential requirement `super` supports two methods; an existing local account or a local `super` service account.
 
-Alternately, for computers (Intel or Apple Silicon) with macOS 11.5 or later, `super` also supports a MDM push software update workflow via [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials). If multiple valid update credential methods are provided then the priority order is as follows; an existing local account, then the local 'super' service account, and finally the MDM push via Jamf Pro API credentials.
+Alternately, for computers (Intel or Apple Silicon) with macOS 11.5 or later, `super` also supports a MDM push software update workflow via [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials).
+
+__If multiple valid update credential methods are provided then the priority order is as follows; an existing local account, then the local 'super' service account, and finally the MDM push via Jamf Pro API credentials.__
 
 ## Update via existing local account
 
