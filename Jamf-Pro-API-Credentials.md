@@ -2,7 +2,9 @@ __Even with root privileges `super` can not enforce software updates on Mac comp
 
 For computers (Intel or Apple Silicon) with macOS 11.5 or later, `super` supports a MDM push software update workflow via [Jamf Pro API](https://developer.jamf.com/jamf-pro/docs/jamf-pro-api-overview) credentials. On older systems the Jamf Pro API credentials will still be validated and saved but the MDM push software update workflow will not be attempted until the system is at least macOS 11.5.
 
-Alternately, for Mac computers with Apple Silicon, `super` also supports workflows that update via [local update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials). (Mac computers with Intel do not require additional local software update credentials.) If multiple valid update credential methods are provided then the priority order is as follows; an existing local account, then the local 'super' service account, and finally the MDM push via Jamf Pro API credentials.
+Alternately, for Mac computers with Apple Silicon, `super` also supports workflows that update via [local update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials). (Mac computers with Intel do not require additional local software update credentials.) 
+
+__If multiple valid update credential methods are provided then the priority order is as follows; an existing local account, then the local 'super' service account, and finally the MDM push via Jamf Pro API credentials.__
 
 __If you are aware of another MDM service that can push macOS software update commands via a public API, then please [submit an Issue](https://github.com/Macjutsu/super/issues) for consideration in a future version of `super`.__
 
