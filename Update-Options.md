@@ -53,6 +53,6 @@ __Configuration Profile Example:__
 
 The `super` workflow performs a system restart even if there are no restart-required Apple software updates available.
 
-This option is especially useful when used along with `--test-mode` or if no restart required system updates are available but you still want to force a system restart. Detailed documentation regarding `--test-mode` can be [found here](https://github.com/Macjutsu/super/wiki/Test_Mode).
+This option is especially useful when used along with `--test-mode` or if no restart required system updates are available but you still want to force a system restart. Detailed documentation regarding `--test-mode` can be [found here](https://github.com/Macjutsu/super/wiki/Test-Mode).
 
 To disable a forced restart by `super` use `--no-force-restart` or `-f`.
