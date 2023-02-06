@@ -24,7 +24,7 @@ __Configuration Profile payload for API service account__
 
 If you want to avoid the "Computers Read" privilege for the Jamf Pro API account you must also deploy a Configuration Profile that contains the computer's Jamf Pro ID.
 
-The `super` repository contains a complete [example MDM Configuration Profile](Jamf-Pro-ID-Only-Example-com.macjutsu.super.mobileconfig) to deploy the Jamf Pro computer ID for the `super` update workflow via MDM push command. Note that this Configuration Profile payload uses the same preference domain of `com.macjutsu.super` as you would use to deploy other `super` options.
+The `super` repository contains a complete [example MDM Configuration Profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Jamf-Pro-ID-Only-Example-com.macjutsu.super.mobileconfig) to deploy the Jamf Pro computer ID for the `super` update workflow via MDM push command. Note that this Configuration Profile payload uses the same preference domain of `com.macjutsu.super` as you would use to deploy other `super` options.
 
 ![Jamf Pro ID Configuration Profile](https://github.com/Macjutsu/super/blob/main/Images/JamfProIDConfigProfile.png)
 
