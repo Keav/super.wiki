@@ -18,7 +18,7 @@ Users may be confused when presented with software update messaging from both `s
 
 To disable automatic Apple software update notifications and banners via MDM you deploy a Configuration Profile with a payload for the `com.apple.notificationsettings` preference domain and a custom managed client payload for the`com.apple.systempreferences` preference domain.
 
-The `super` repository contains a complete [example MDM Configuration Profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Recommended-Apple-Software-Update-Settings.mobileconfig) to disable automatic Apple software update notifications and banners.
+The `super` repository contains a complete [example MDM Configuration Profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Apple-Software-Update-Disable-Notifications.mobileconfig) to disable automatic Apple software update notifications and banners.
 
 __Software Update Notifications Configuration Profile in Jamf Pro__
 
