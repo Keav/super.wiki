@@ -12,7 +12,7 @@ S.U.P.E.R.M.A.N. (or just `super`) enforces macOS updates and upgrades via multi
 - To enforce automatic macOS updates or upgrades __via Jamf Pro MDM requires__ macOS 11.5 or later, [Jamf Pro](https://www.jamf.com/products/jamf-pro/) 10.35 or later, and providing `super` with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials).
 - At this time the only MDM enforcement workflow supported by `super` is Jamf Pro.
 
-- __If no credentials are provided to`super` then macOS updates and upgrades can not be enforced on Mac computers with Apple silicon. In this case `super` prompts the user to provide their local account password.__
+### If no credentials are provided to`super` then macOS updates and upgrades can not be enforced on Mac computers with Apple silicon. In this case `super` prompts the user to provide their local account password.
 
 __User authentication dialog__
 
