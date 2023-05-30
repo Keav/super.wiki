@@ -16,7 +16,7 @@ __Installing via Terminal__
 
 As a default, `super` attempts to update the system. However, you can use the `--test-mode` option to experiment with all the other `super` options without actually applying any software updates.
 
-Detailed documentation regarding the `--test-mode` option can be [found here](https://github.com/Macjutsu/super/wiki/Test-Mode).
+Detailed documentation regarding the `--test-mode` option can be [found here](https://github.com/Macjutsu/super/wiki/Testing-And-Validation).
 
 __Test mode via Terminal__
 ![Test mode via Terminal](https://github.com/Macjutsu/super/blob/main/Images/TestModeTerminal.png)
