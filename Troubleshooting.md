@@ -4,28 +4,27 @@ Examples `super` logs of successful workflow results can be [found here](https:/
 
 ## Understanding The super.log
 
-The main `super` workflow log is the super.log. This log is located at `/Library/Management/super/super.log` as set by the `$superLOG` script parameter. When run from the command line, `super` also outputs the content of the super.log in real time.
+The main `super` workflow log is the super.log. This log is located at /Library/Management/super/super.log as set by the `$superLOG` script parameter. When run from the command line, `super` also outputs the content of the super.log in real time.
 
 Not only is this the main `super` workflow log, it's the only log that is designed to be easily human readable. As such, it should be the first thing you look at when troubleshooting workflow issues.
 
 When `super` is initially installed (via any method) or deployed via [Jamf Pro](https://www.jamf.com/products/jamf-pro/) only the initial installation and startup super.log entries are returned to the install process or Jamf Pro Policy log. This is by design, so as not to hang the install process or Jamf Pro agent while the rest of the `super` update workflow (which may take a very long time) continues.
 
-__super.log line entry example:__
+__super.log line entry example:__  
 `
 Thu May 25 10:34:33 kmwmax super[15172]: Status: No available software update(s) or they may be deferred via configuration profile.
 `
+
 As you can see from this super.log example, the beginning of the log line entry contains the date, time, computer hostname, process name, and process ID. This format can be modified via the `sendToLog()` and `sendToEcho()` script functions.
 
 While the super.log can appear daunting, you can easily narrow your troubleshooting scope by searching for the phrases "Warning" or "Error" in the super.log. The built-in macOS Console.app is not only the default application for the ".log" file type, it also has great text search and filter functionality.
 
 ## Open `super` Logs in Console
 
-If you are logged into the macOS GUI, this option automatically opens all available `super` generated logs in the Console.app.
+If you are logged into the macOS GUI, this option automatically opens all available `super` generated logs in the Console.app. This option can not be set via a MDM configuration profile.
 
 __Command option examples:__  
 `--open-logs` or `-o` or `-O`
-
-This option can not be set via a MDM configuration profile.
 
 ## Use `super` Verbose Mode
 
@@ -38,27 +37,19 @@ __Command option disable examples:__
 `--verbose-mode-off` or `-v`
 
 __Configuration profile example:__  
-`<key>VerboseMode</key>
-<true/>`
+`<key>VerboseMode</key>`
+`<true/>`
 
-__super.log verbose mode line entry example:__
+__super.log verbose mode line entry example:__  
 `
 Thu May 25 10:38:05 kmwmax super[15661]: Verbose Mode: Function checkCurrentUser: currentUserADMIN is: TRUE
 `
+
 Even in verbose mode, the super.log remains the primary source of `super` workflow information. As you can see from this verbose mode super.log example, in addition to the standard log line information, the phrase "Verbose Mode" appears as does the specific `super` script function name that was running at the time. Knowing the specific script function can significantly help finding the source of any potential issues within the `super` script.
 
-Useful information in the verbose mode super.log includes; the values of internal `super` script parameters, the contents of the `super` preference file `/Library/Management/super/com.macjutsu.super.plist`, and the output of other helper commands or processes used in the `super` workflow.
+Useful information in the verbose mode super.log includes; the values of internal `super` script parameters, the contents of the `super` preference file /Library/Management/super/com.macjutsu.super.plist, and the output of other helper commands or processes used in the `super` workflow.
 
 Further, when `super` is run with the `--verbose-mode` option, update credential passwords are also displayed in the command line but are not be saved to the super.log file on disk. This obviously helps identify password-related issues.
-
-## Reset Local `super` Settings
-
-Delete all locally saved non-credential options, thus returning `super` to its defaults.
-
-__Command option examples:__  
-`--reset-super` or `-x` or `-X`
-
-Sometimes the `super` preferences file may contain settings that are causing unexpected results, so resetting these settings can help resolve issues. For example, if you make changes to `super` settings via a MDM configuration profile, consider also using the `--reset-super` option to clear any locally cached `super` options that may cause conflicts.
 
 ## Reset Local `super` Settings
 
