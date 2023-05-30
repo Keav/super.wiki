@@ -41,8 +41,8 @@ You can significantly reduce the security risk of the Jamf Pro API account by av
 The "Computers Read" Jamf Pro privilege is only required by `super` to collect the computer's Jamf Pro ID. However, this requirement can also be fulfilled with a MDM configuration profile. In other words, you don't have to grant the "Computers Read" privileges to the Jamf Pro API account used by `super` if you also deploy a `super` MDM configuration profile that contains the following XML keys:
 
 __Configuration profile example:__  
-`<key>JamfProID</key>  
-<string>$JSSID</string>`
+`<key>JamfProID</key>`  
+`<string>$JSSID</string>`
 
 Detailed documentation regarding the deployment of `super` settings via Jamf Pro can be [found here](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment).
 
@@ -59,25 +59,29 @@ __Command option disable example:__
 `--user-auth-mdm-failover=X`
 
 __Configuration profile example:__  
-`<key>UserAuthMDMFailover</key>  
-<string>NOSERVICE,INSTALLNOW,BOOTSTRAP</string>`
+`<key>UserAuthMDMFailover</key>`  
+`<string>NOSERVICE,INSTALLNOW,BOOTSTRAP</string>`
 
 __User authentication dialog__
-
 ![User authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthDefaultDialog.png)
 
 You can use any combination of the following user authentication MDM failover types:
 
 - Fail over any time the MDM workflow fails (this encompasses all of the other failover types):  
 `--user-auth-mdm-failover=ALWAYS`
+
 - Fail over if the MDM service is unavailable or the API account fails to authenticate:  
 `--user-auth-mdm-failover=NOSERVICE`
+
 - Fail over if the MDM workflow fails and a hard deadline has passed:  
 `--user-auth-mdm-failover=HARD`
+
 - Fail over if the MDM workflow fails and a soft deadline has passed:  
 `--user-auth-mdm-failover=SOFT`
+
 - Fail over if the MDM workflow fails during an install now workflow:  
 `--user-auth-mdm-failover=INSTALLNOW`
+
 - Fail over if `super` has detected a problem with the computer's bootstrap token escrow:  
 `--user-auth-mdm-failover=BOOTSTRAP`
 
