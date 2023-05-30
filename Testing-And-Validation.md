@@ -112,6 +112,8 @@ The macOS update workflow remains paused and the notification remains open until
 
 If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient battery power then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior).
 
+__Insufficient power notification__
+![Insufficient power notification](https://github.com/Macjutsu/super/blob/main/Images/InsufficientPowerNotification.png)
 
 ### Battery Level Testing Override
 
@@ -120,9 +122,12 @@ Override the default battery level percentage which is set to 50 percent via the
 __Command option example:__  
 `--battery-level=90`
 
+__Command option disable example:__  
+`--battery-level=X`
+
 __Configuration profile example:__  
-`<key>BatteryLevel</key>  
-<string>90</string>`
+`<key>BatteryLevel</key>`  
+`<string>90</string>`
 
 You can set the battery level override to any whole number including a number over 100 percent to easily test the insufficient power notification. While changing the default battery level percentage is useful for testing workflows it is not recommend for production.
 
