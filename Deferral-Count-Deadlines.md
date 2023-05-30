@@ -3,7 +3,6 @@ If there is no actively logged in user (the system is at the login window) then 
 Deferral count deadlines allow you to specify the maximum number of deferrals allowed. There are three types of deferral count deadlines; focus, soft, and hard. You can set a focus count deadline along with a soft count deadline or a hard count deadline. In other words, you can not have both a soft count deadline and a hard count deadline at the same time.
 
 __Count deadline dialog__
-
 ![Count deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/CountDialog.png)
 
 ## Focus Count Deadline
@@ -17,23 +16,18 @@ __Command option disable example:__
 `--focus-count=X`
 
 __Configuration profile example:__  
-`<key>FocusCount</key>  
-<string>5</string>`
+`<key>FocusCount</key>`  
+`<string>5</string>`
 
 The `--focus-count` deadline count must be met before the `--soft-count` or `--hard-count` deadline counters are started. Also, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines) that have passed can override the focus count deadline.
 
 You should also consider setting the `--focus-defer` option, otherwise the focus deferral timer is based on [the `--default-defer` timer](https://github.com/Macjutsu/super/wiki/Deferral-Options).
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum focus count deadline by specifying a value of "0":  
-`--focus-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum focus count deadline by specifying a value of "0": `--focus-count=0`
 
 ## Soft Count Deadline
 
 The maximum number of user selected deferrals allowed before showing a soft deadline dialog. A soft deadline displays an interactive update restart dialog indicating that no more deferrals are allowed.
-
-__Soft count deadline dialog__
-
-![Soft count deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/SoftCountDialog.png)
 
 __Command option example:__  
 `--soft-count=5`
@@ -42,21 +36,19 @@ __Command option disable example:__
 `--soft-count=X`
 
 __Configuration profile example:__  
-`<key>SoftCount</key>  
-<string>5</string>`
+`<key>SoftCount</key>`  
+`<string>5</string>`
 
 If you also use the `--focus-count` option then it's deadline count must be met before the `--soft-count` deadline counter is started. Also, the `--soft-count` option can not be used along with the `--hard-count` option as logically there can only be one behavior after the maximum number of user deferrals has been met. Finally, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines) that have passed can override the soft count deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft count deadline by specifying a value of "0":  
-`--soft-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft count deadline by specifying a value of "0": `--soft-count=0`
+
+__Soft count deadline dialog__
+![Soft count deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/SoftCountDialog.png)
 
 ## Hard Count Deadline
 
 The maximum number of user selected deferrals allowed before the computer automatically restarts for updates without asking the user for approval. However, the user is notified that a restart is pending.
-
-__Hard count deadline notification__
-
-![Hard count deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardCountNotification.png)
 
 __Command option example:__  
 `--hard-count=5`
@@ -65,20 +57,21 @@ __Command option disable example:__
 `--hard-count=X`
 
 __Configuration profile example:__  
-`<key>HardCount</key>  
-<string>5</string>`
+`<key>HardCount</key>`  
+`<string>5</string>`
 
 If you also use the `--focus-count` option then it's deadline count must be met before the `--hard-count` deadline counter is started. Also, the `--hard-count` option can not be used along with the `--soft-count` option as logically there can only be one behavior after the maximum number of user deferrals has been met. Finally, other maximum [days deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Days-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines) that have passed can override the hard count deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard count deadline by specifying a value of "0":  
-`--hard-count=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard count deadline by specifying a value of "0": `--hard-count=0`
+
+__Hard count deadline notification__
+![Hard count deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardCountNotification.png)
 
 ## Apple Silicon User Authentication
 
 On Mac computers with Apple silicon, [if no update credentials are provided for enforcement](https://github.com/Macjutsu/super/wiki/Requirements), then the user is prompted for their local password even if a soft or hard count deadline has passed.
 
 __Count deadline user authentication dialog__
-
 ![Count deadline user authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthCountDialog.png)
 
 ## Restart All Deferral Counters
