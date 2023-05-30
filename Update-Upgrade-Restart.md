@@ -13,16 +13,15 @@ __Command option disable examples:__
 `--allow-upgrade-off` or `-m`
 
 __Configuration profile example:__  
-`<key>AllowUpgrade</key>  
-<true/>`
-
-__Default macOS Upgrade Dialog__
-
-![Default macOS Upgrade Dialog](https://github.com/Macjutsu/super/blob/main/Images/UpgradeDialog.png)
+`<key>AllowUpgrade</key>`  
+`<true/>`
 
 With this option enabled `super` leverages `erase-install.sh` to find compatible macOS upgrade versions. If a newer macOS upgrade is available then the `super` workflow attempts to download and install the upgrade. The `super` workflow always selects the newest compatible macOS upgrade version unless otherwise specified by the `--upgrade-target` option.
 
 Even if there is no macOS upgrade available, and you leave this option enabled, the `super` workflow continues to install any available macOS updates. In other words, if you enable the `--allow-upgrade` option then the `super` workflow attempts all macOS updates and upgrades throughout time.
+
+__Default macOS Upgrade Dialog__
+![Default macOS Upgrade Dialog](https://github.com/Macjutsu/super/blob/main/Images/UpgradeDialog.png)
 
 ## Target macOS Upgrade Version
 
@@ -32,8 +31,8 @@ __Command option example:__
 `--target-upgrade=12`
 
 __Configuration profile example:__  
-`<key>TargetUpgrade</key>  
-<string>12</string>`
+`<key>TargetUpgrade</key>`  
+`<string>12</string>`
 
 With this option enabled `super` does not select any major macOS upgrades newer than the targeted version. For example, if you specified `--target-upgrade=12` then the `super` workflow never attempts to install upgrades to macOS 13 or newer.
 
@@ -52,8 +51,8 @@ __Command option disable examples:__
 `--allow-rsr-updates-off` or `-r`
 
 __Configuration profile example:__  
-`<key>AllowRSRUpdates</key>  
-<true/>`
+`<key>AllowRSRUpdates</key>`  
+`<true/>`
 
 Apple introduced RSR updates with macOS 13, so this setting is ignored on previous versions of macOS.
 
@@ -74,14 +73,13 @@ __Command option disable examples:__
 `--enforce-non-system-updates-off` or `-n`
 
 __Configuration profile example:__  
-`<key>EnforceNonSystemUpdates</key>  
-<true/>`
-
-__Non-System Software Update Notification__
-
-![Non-System Software Update Notification](https://github.com/Macjutsu/super/blob/main/Images/EnforceNonSystemUpdates.png)
+`<key>EnforceNonSystemUpdates</key>`  
+`<true/>`
 
 With this option enabled, if non-system Apple software updates are found, they are immediately downloaded and installed. In addition, if there is an active logged in user at the time of installation, a notification is temporarily shown in case any open applications that are being updated are automatically restarted.
+
+__Non-System Software Update Notification__
+![Non-System Software Update Notification](https://github.com/Macjutsu/super/blob/main/Images/EnforceNonSystemUpdates.png)
 
 ## Skip All Updates
 
@@ -94,8 +92,8 @@ __Command option disable examples:__
 `--skip-updates-off` or `-s`
 
 __Configuration profile example:__  
-`<key>SkipUpdates</key>  
-<true/>`
+`<key>SkipUpdates</key>`  
+`<true/>`
 
 __DO NOT USE this option if you want to perform macOS updates. This option is literally designed for the case when you do not want to perform any Apple software updates.__
 
@@ -116,8 +114,8 @@ __Command option disable examples:__
 `--restart-without-updates-off` or `-w`
 
 __Configuration profile example:__  
-`<key>RestartWithoutUpdates</key>  
-<true/>`
+`<key>RestartWithoutUpdates</key>`  
+`<true/>`
 
 __DO NOT USE this option if you want to perform macOS updates. This option is literally designed for the case when you do not want to perform a macOS update but you still want to enforce a system restart.__
 
@@ -134,8 +132,8 @@ __Command option disable examples:__
 `--policy-triggers=X`
 
 __Configuration profile example:__  
-`<key>PolicyTriggers</key>  
-<string>Trigger1,Trigger2,Trigger3</string>`
+`<key>PolicyTriggers</key>`  
+`<string>Trigger1,Trigger2,Trigger3</string>`
 
 With this option enabled the `super` workflow runs the Jamf Pro Policy Triggers first, immediately followed by the macOS update or upgrade. As a default behavior, Jamf Pro Policies only run if the system also needs to restart for Apple software updates.
 
