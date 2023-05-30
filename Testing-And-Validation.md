@@ -131,22 +131,19 @@ __Configuration profile example:__
 
 You can set the battery level override to any whole number including a number over 100 percent to easily test the insufficient power notification. While changing the default battery level percentage is useful for testing workflows it is not recommend for production.
 
-To return the default battery level to its original setting of 50 percent use a value of "X": `--battery-level=X`
-
 ### Battery Level Notification Timeout
 
-Override the default battery level timeout which is set to 3600 seconds (1 hour) via the `$batteryTimeoutSECONDS` script parameter.
+Override the default battery level timeout which is set to 3600 seconds (1 hour) via the `$batteryTimeoutSECONDS` script parameter. Times less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
 __Command option example:__  
 `--battery-timeout=1800`
 
+__Command option disable example:__  
+`--battery-timeout=X`
+
 __Configuration profile example:__  
 `<key>BatteryTimeout</key>  
 <string>1800</string>`
-
-Times less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly.
-
-To return the battery level timeout to its original setting of 3600 seconds (1 hour) use a value of "X": `--battery-timeout=X`
 
 ## Reset Local `super` Settings
 
@@ -159,4 +156,4 @@ Sometimes the `super` preferences file may contain settings that are causing une
 
 You can also use this option along with [the `--delete-accounts` option to delete any saved update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials). In addition, you can use the `--reset-super` option along with [the `--skip-updates` option to fully disable any active or deferred `super` update workflows](https://github.com/Macjutsu/super/wiki/Update-Upgrade-Restart). With this combination of options, the `super` workflow deletes any local `super` settings, kills any existing `super` processes, and deletes the `super` LaunchDaemon.
 
-This option to reset `super` can not be set via [a MDM configuration profile](https://github.com/Macjutsu/super/wiki/Configure-Settings). However, any other options that are specified via a MDM configuration profile remain in effect.
+This option can not be set via a MDM configuration profile. However, any other deferral options that are specified via [a `super` MDM configuration profile](https://github.com/Macjutsu/super/wiki/Configure-Settings#mdm-configuration-profile) remain in effect.
