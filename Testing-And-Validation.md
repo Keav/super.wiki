@@ -59,7 +59,7 @@ If there is not adequate free storage space, and a user is currently logged in, 
 
 The macOS update workflow remains paused and the notification remains open until there is enough free storage space to continue with the workflow. No countdown is displayed in the notification but this pause in the workflow times out after 3600 seconds (1 hour). You can adjust this timeout as documented later on this page.
 
-If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient free storage space then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior).
+If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient free storage space then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior#error-deferral-timer).
 
 __Insufficient storage notification__
 ![Insufficient storage notification](https://github.com/Macjutsu/super/blob/main/Images/InsufficientStorageNotification.png)
@@ -110,7 +110,7 @@ For portable Mac computers `super` validates that the system is either connected
 
 The macOS update workflow remains paused and the notification remains open until the user connects a power adapter. No countdown is displayed in the notification but this pause in the workflow times out after 3600 seconds (1 hour). You can adjust this timeout as documented later on this page.
 
-If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient battery power then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior).
+If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient battery power then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior#error-deferral-timer).
 
 __Insufficient power notification__
 ![Insufficient power notification](https://github.com/Macjutsu/super/blob/main/Images/InsufficientPowerNotification.png)
