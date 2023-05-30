@@ -1,16 +1,19 @@
-S.U.P.E.R.M.A.N. (or just `super`) enforces Apple software updates via one of two workflows; via local `softwareupdate` or via MDM push. At this time `super` does not support Mac App Store updates, or [major macOS upgrades](https://support.apple.com/guide/deployment/manage-software-updates-depc4c80847a), or [Studio Display Firmware Updates](https://support.apple.com/en-us/HT213110).
+S.U.P.E.R.M.A.N. (or just `super`) enforces macOS updates and upgrades via multiple workflows that vary based on the system's current macOS version and CPU architecture. At this time `super` does not support [Mac App Store updates](https://support.apple.com/guide/app-store/update-apps-fir9b01adda3) or [Studio Display Firmware Updates](https://support.apple.com/en-us/HT213110).
 
-## Mac computers with Intel
+## Mac Computers With Intel
 
-- Update via `softwareupdate` workflow validated on macOS 10.14 and later. Earlier versions of macOS may work, but have not been validated.
-- Update via MDM workflow requires macOS 11.5 or later, [Jamf Pro](https://www.jamf.com/products/jamf-pro/) 10.35 or later, and providing `super` with with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials).
+- macOS update and upgrade workflows validated on macOS 10.14 and later. Earlier versions of macOS may work, but have not been validated.
+- The `super` script must run with system (root) privileges, but otherwise no additional credentials or MDM service is required.
 
-## Mac computers with Apple Silicon
+## Mac Computers With Apple Silicon
 
-- Update via `softwareupdate` workflow __requires__ providing `super` with [local update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials).
-- Update via MDM workflow __requires__ macOS 11.5 or later, [Jamf Pro](https://www.jamf.com/products/jamf-pro/) 10.35 or later, and providing `super` with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials).
-- __If no update credentials are provided to`super` then system updates can not be enforced on Apple Silicon computers. In this case `super` will prompt the user to update locally.__
+- The `super` script must run with system (root) privileges.
+- To enforce automatic macOS updates or upgrades __without using an MDM requires__ providing `super` with the [local credentials of an existing account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials).
+- To enforce automatic macOS updates or upgrades __via Jamf Pro MDM requires__ macOS 11.5 or later, [Jamf Pro](https://www.jamf.com/products/jamf-pro/) 10.35 or later, and providing `super` with [Jamf Pro API credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials).
+- At this time the only MDM enforcement workflow supported by `super` is Jamf Pro.
 
-__Self update notification__
+- __If no credentials are provided to`super` then macOS updates and upgrades can not be enforced on Mac computers with Apple silicon. In this case `super` prompts the user to provide their local account password.__
 
-![Self update example](https://github.com/Macjutsu/super/blob/main/Images/SelfUpdateExample.png)
+__User authentication dialog__
+
+![User authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthExample.png)

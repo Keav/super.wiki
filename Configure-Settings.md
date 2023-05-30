@@ -1,35 +1,37 @@
-Once you have figured out which `super` options you prefer, you can deploy the settings via command line, your own custom script, or a MDM Configuration Profile.
+Once you have figured out which `super` options you prefer, you can deploy the settings via command line, your own custom script, or a MDM configuration profile.
 
-## Configure via command line or script
+## Configure via Command Line or Script
 
-When `super` is running it maintains a settings file similar to a regular application. This means that many `super` options passed in via command line or script are automatically saved the first time you use them. For example, you only need to use the `--test-mode` option once. After that, every time you run `super` it remains in test mode until you disable it. To disable test mode you use the `--no-test-mode` option.
+The `super` script automatically installs itself (and various other accoutrements) anytime it's ran from outside its working folder /Library/Management/super/. This installation location is acceptable for most administrators so there is not a `super` option to modify this default path. However, because `super` is a `bash` script, you can easily modify the `superFOLDER="/Library/Management/super"` parameter via any text editor prior to running or deploying `super`.
 
-The `super` settings file is /Library/Management/super/com.macjutsu.super.plist. While you can technically edit this settings file directly, you should avoid this and simply use the built-in `super` options.
+After installation `super` maintains a settings a settings file similar to a regular application. This means that many `super` options passed in via command line or script are automatically saved the first time you use them. For example, you only need to use the `--test-mode` option once. After that, every time you run `super` it remains in test mode until you disable it. To disable test mode you use the `--test-mode-off` option. You can find out more about `super` [test mode here](https://github.com/Macjutsu/super/wiki/Test-Options).
 
-## Reset local `super` settings
+The `super` settings file default location is /Library/Management/super/com.macjutsu.super.plist. While you can technically edit this settings file directly, you should avoid this and simply use the built-in `super` options.
 
-__Command Option Examples:__  
-`--reset-super` or `-x` or `-X`
+## Reset Local `super` Settings
 
 Delete all locally saved non-credential options, thus returning `super` to its defaults.
 
-Resetting `super` can be especially useful after exploring features and options in test mode. You can also use this option along with `--delete-accounts` to delete any saved update credentials. Lastly, you can use the `--reset-super` option along with the `--skip-updates` option to fully disable any active or deferred `super` update workflows. With this combination of options, the `super` workflow will delete any local `super` settings, kill any existing `super` processes, and delete the `super` LaunchDaemon.
+__Command option examples:__  
+`--reset-super` or `-x` or `-X`
 
-This option can not be set via a MDM Configuration Profile. However, any other options that are specified via a MDM configuration profile will remain in effect, as documented later on this page.
+Resetting `super` can be especially useful after exploring features and options in test mode or upgrading to a newer version of `super`. You can also use this option along with the [`--delete-accounts` option to delete any saved update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials). In addition, you can use the `--reset-super` option along with [the `--skip-updates` option to fully disable any active or deferred `super` update workflows](https://github.com/Macjutsu/super/wiki/Update-Upgrade-Restart). With this combination of options, the `super` workflow delets any local `super` settings, kills any existing `super` processes, and deletes the `super` LaunchDaemon.
+
+This option to reset `super` can not be set via a MDM configuration profile. However, any other options that are specified via a MDM configuration profile reamin in effect, as documented later on this page.
 
 ## MDM Configuration Profile
 
-If there are specific `super` options you plan to set permanently then you should consider deploying these settings via a MDM configuration profile. In addition to over-the-air deployment, using a MDM Configuration profile also allows you to enforce your options. In other words, if a specific `super` option is deployed via a MDM Configuration Profile then it cannot be changed locally.
+If there are specific `super` options you plan to set "permanently" then you should consider deploying these settings via a MDM configuration profile. In addition to over-the-air deployment, using a MDM configuration profile also allows you to enforce your options. In other words, if a specific `super` option is deployed via a MDM configuration profile then it cannot be ignored or changed via local command options.
 
-The MDM Configuration Profile specification allows for custom settings deployed via application specific preference domains. In the case of `super`, the preference domain is `com.macjutsu.super`. Throughout this Wiki you'll find "Configuration Profile Examples" detailing the option-specific keys to be used in the `super` MDM Configuration Profile.
+The MDM configuration profile specification allows for custom settings deployed via application specific preference domains. In the case of `super`, the preference domain is `com.macjutsu.super`. Throughout this Wiki you'll find configuration profile example text detailing the option-specific XML formated keys to be used in the `super` MDM configuration profile.
 
-### DO NOT DEPLOY the "all options" examples as is. These are example templates and you should remove all preference keys that are not required by your deployment.
-
-The `super` repository contains a variety of MDM example files:
+The `super` repository contains a variety of MDM configuration profile example files:
 
 * [Jamf Pro ID only example as a .plist](https://github.com/Macjutsu/super/blob/main/Example-MDM/Jamf-Pro-ID-Only-Example-com.macjutsu.super.plist)
 * [Jamf Pro ID only example as a .mobileconfig](https://github.com/Macjutsu/super/blob/main/Example-MDM/Jamf-Pro-ID-Only-Example-com.macjutsu.super.mobileconfig)
-* [All `super` options example as a .plist](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.plist)
-* [All `super` options example as a .mobileconfig](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.mobileconfig)
+* [All options example as a .plist](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.plist)
+* [All options example as a .mobileconfig](https://github.com/Macjutsu/super/blob/main/Example-MDM/All-Options-Example-DO-NOT-DEPLOY-com.macjutsu.super.mobileconfig)
 
-The ".plist" examples will need to be inserted into a Config Profile, whereas the ".mobileconfig" examples are already complete. Consult your vendor-specific MDM documentation for importing custom Configuration Profile settings.
+__DO NOT DEPLOY the "all options" examples as is. It is for example only and contains conflicting example settings that  cause errors if deployed as is. Before deploying you should evaluate all example settings for your specific environment by removing any setting that is not required and auditing any remaining settings for appropriateness.__
+
+The ".plist" examples need to be inserted into a new MDM configuration profile payload, whereas the ".mobileconfig" examples are already complete. Consult your vendor-specific MDM documentation for importing custom configuration profile settings.

@@ -6,37 +6,39 @@
 
 [Getting Started](https://github.com/Macjutsu/super/wiki/Getting-Started)
 
-## Deferments and Deadlines
+## Workflow Options
 
-[Deferment Options](https://github.com/Macjutsu/super/wiki/Deferment-Options)
+[Update, Upgrade, & Restart](https://github.com/Macjutsu/super/wiki/Update-Upgrade-Restart)
 
-[Deferment Count Deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Count-Deadlines)
+[User Initiated Workflows](https://github.com/Macjutsu/super/wiki/User-Initiated-Workflows)
 
-[Deferment Day Deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Days-Deadlines)
+[Apple Silicon Local Credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials)
 
-[Deferment Date Deadlines](https://github.com/Macjutsu/super/wiki/Deferment-Date-Deadlines)
+[Apple Silicon Jamf Pro API Credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials)
+
+## Deferrals and Deadlines
+
+[Deferral Behavior](https://github.com/Macjutsu/super/wiki/Deferral-Behavior)
+
+[Deferral Count Deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Count-Deadlines)
+
+[Deferral Day Deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Days-Deadlines)
+
+[Deferral Date Deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines)
 
 ## Dialogs and Notifications
 
-[Display Options](https://github.com/Macjutsu/super/wiki/Display-Options)
+[Display Behavior](https://github.com/Macjutsu/super/wiki/Display-Behavior)
 
-[Display Icon](https://github.com/Macjutsu/super/wiki/Display-Icon)
+[Display Customization](https://github.com/Macjutsu/super/wiki/Display-Customization)
 
 [Display Language](https://github.com/Macjutsu/super/wiki/Display-Language)
 
-## Update Workflows
+## Test and Troubleshoot
 
-[Update Options](https://github.com/Macjutsu/super/wiki/Update-Options)
+[Testing and Validation](https://github.com/Macjutsu/super/wiki/Testing-And-Validation)
 
-[Local Update Credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials)
-
-[Jamf Pro API Credentials](https://github.com/Macjutsu/super/wiki/Jamf-Pro-API-Credentials)
-
-## Testing and Validation
-
-[Test Mode](https://github.com/Macjutsu/super/wiki/Test-Mode)
-
-[Logs](https://github.com/Macjutsu/super/wiki/Logs)
+[Troubleshooting](https://github.com/Macjutsu/super/wiki/Troubleshooting)
 
 ## Deployment
 
@@ -45,4 +47,3 @@
 [Apple Software Update Settings](https://github.com/Macjutsu/super/wiki/Apple-Software-Update-Settings)
 
 [Jamf Pro Deployment](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment)
-
