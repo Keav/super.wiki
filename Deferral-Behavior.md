@@ -51,7 +51,7 @@ __Configuration profile example:__
 `<key>MenuDefer</key>`  
 `<string>300,1800,3600,7200</string>`
 
-The time selections are specified with one or more number of seconds that are comma separated with no spaces. The first number in the list is the default selection for the menu, thus it is automatically selected if you also set [the `--display-timeout` option](https://github.com/Macjutsu/super/wiki/Display-Options). Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
+The time selections are specified with one or more number of seconds that are comma separated with no spaces. The first number in the list is the default selection for the menu, thus it is automatically selected if you also set [the `--defer-dialog-timeout` option](https://github.com/Macjutsu/super/wiki/Display-Behavior#defer-dialog-timeout). Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
 __Update dialog with pop-up deferral menu__
 ![Update dialog with pop-up deferral menu](https://github.com/Macjutsu/super/blob/main/Images/MenuDeferDialog.png)
