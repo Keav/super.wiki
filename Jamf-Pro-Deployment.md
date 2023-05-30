@@ -27,9 +27,9 @@ __DO NOT DEPLOY the "all options" examples as is. It is for example only and con
 
 The ".plist" examples need to be inserted into a new MDM configuration profile payload, whereas the ".mobileconfig" examples are already complete. Consult with the [Jamf Pro documentation](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Computer_Configuration_Profiles.html) for details regarding importing custom configuration profile settings.
 
-### Profile Payload For The Jamf Pro API Service Account
+### Profile Payload For The [Jamf Pro API Service Account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials)
 
-To harden the security profile of the Jamf Pro API service account you can avoid using the "Computers Read" privilege by deploying a MDM configuration profile payload that contains the computer's Jamf Pro ID.
+To harden the security profile of [the Jamf Pro API service account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials) you can avoid using the "Computers Read" privilege by deploying a MDM configuration profile payload that contains the computer's Jamf Pro ID.
 
 __Computer JSSID configuration profile in Jamf Pro__
 
@@ -37,9 +37,9 @@ __Computer JSSID configuration profile in Jamf Pro__
 
 As you can see, the Jamf Pro ID setting `JSSID` is part of the same `com.macjutsu.super` preference domain used for all other managed `super` settings. Obviously this setting can ride along with the rest of the `super` settings the same configuration payload.
 
-### Profile Payload For Creating a `super` Service Account
+### Profile Payload For [Creating a `super` Service Account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials#local-super-service-account-details)
 
-If you want `super` to create a local service account via Jamf Pro you must also deploy a [Privacy Preferences Policy Control (PPPC) configuration payload](https://support.apple.com/guide/deployment/privacy-preferences-policy-control-payload-dep38df53c2a). Specifically, you must allow the "SystemPolicySysAdminFiles" privilege for the `/usr/local/jamf/bin/jamf` and `com.jamf.management.Jamf` application identifiers.
+If you want `super` to [create a local service account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials#local-super-service-account-details) via Jamf Pro you must also deploy a [Privacy Preferences Policy Control (PPPC) configuration payload](https://support.apple.com/guide/deployment/privacy-preferences-policy-control-payload-dep38df53c2a). Specifically, you must allow the "SystemPolicySysAdminFiles" privilege for the `/usr/local/jamf/bin/jamf` and `com.jamf.management.Jamf` application identifiers.
 
 __PPPC configuration profile in Jamf Pro__
 
