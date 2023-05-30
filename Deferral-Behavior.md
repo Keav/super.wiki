@@ -6,21 +6,20 @@ Regardless of the user being logged in or not, there are a variety of reasons wh
 
 The number of seconds to defer until the next update workflow attempt if a user choses not to update restart.
 
-__Update dialog with a 2 hour defer button__
-
-![Update dialog with a 2 hour defer button](https://github.com/Macjutsu/super/blob/main/Images/DefaultDeferDialog.png)
-
 __Command option example:__  
 `--default-defer=7200`
 
+__Command option disable example:__  
+`--default-defer=X`
+
 __Configuration profile example:__  
-`<key>DefaultDefer</key>  
-<string>7200</string>`
+`<key>DefaultDefer</key>`  
+`<string>7200</string>`
 
 Using this option overrides the default deferral time which is set to 3600 seconds (1 hour) via the `$defaultDeferSECONDS` script parameter. Also see the `--menu-defer` option to display a pop-up menu allowing the user to select an alternate deferral time. Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
-To return the default deferral timer to its original setting of 3600 seconds (1 hour) use a value of "X":  
-`--default-defer=X`
+__Update dialog with a 2 hour defer button__
+![Update dialog with a 2 hour defer button](https://github.com/Macjutsu/super/blob/main/Images/DefaultDeferDialog.png)
 
 ## Focus Deferral Timer
 
@@ -33,8 +32,8 @@ __Command option disable example:__
 `--focus-defer=X`
 
 __Configuration profile example:__  
-`<key>FocusDefer</key>  
-<string>7200</string>`
+`<key>FocusDefer</key>`  
+`<string>7200</string>`
 
 With this option you should also consider using the `--focus-count`, `--focus-days`, or `--focus-date` options to ensure users are offered a chance to defer before an update restart is automatically enforced via soft or hard deadlines. Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
@@ -42,20 +41,20 @@ With this option you should also consider using the `--focus-count`, `--focus-da
 
 Display a deferral time pop-up menu in the non-deadline update restart dialog that allows the user to override the `--default-defer` timer.
 
-__Update dialog with pop-up deferral menu__
-
-![Update dialog with pop-up deferral menu](https://github.com/Macjutsu/super/blob/main/Images/MenuDeferDialog.png)
-
 __Command option example:__  
 `--menu-defer=300,1800,3600,7200`
 
+__Command option disable example:__  
+`--menu-defer=X`
+
 __Configuration profile example:__  
-`<key>MenuDefer</key>  
-<string>300,1800,3600,7200</string>`
+`<key>MenuDefer</key>`  
+`<string>300,1800,3600,7200</string>`
 
 The time selections are specified with one or more number of seconds that are comma separated with no spaces. The first number in the list is the default selection for the menu, thus it is automatically selected if you also set [the `--display-timeout` option](https://github.com/Macjutsu/super/wiki/Display-Options). Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
-To disable menu deferral timer option use a value of "X": `--menu-defer=X`
+__Update dialog with pop-up deferral menu__
+![Update dialog with pop-up deferral menu](https://github.com/Macjutsu/super/blob/main/Images/MenuDeferDialog.png)
 
 ## Error Deferral Timer
 
@@ -68,8 +67,8 @@ __Command option disable example:__
 `--Error-defer=X`
 
 __Configuration profile example:__  
-`<key>ErrorDefer</key>  
-<string>7200</string>`
+`<key>ErrorDefer</key>`  
+`<string>7200</string>`
 
 Using this option overrides the default error deferral time which is set to 3600 seconds (1 hour) via the `$errorDeferSECONDS` script parameter. Times less than 120 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
@@ -84,8 +83,8 @@ __Command option disable example:__
 `--recheck-defer=X`
 
 __Configuration profile example:__  
-`<key>RecheckDefer</key>  
-<string>86400</string>`
+`<key>RecheckDefer</key>`  
+`<string>86400</string>`
 
 Logically, this option can not be used along with the `--skip-updates` option. Times less than 120 seconds or more than 2628288 seconds (30 days) are rounded accordingly.
 
