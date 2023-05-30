@@ -3,7 +3,6 @@ If there is no actively logged in user (the system is at the login window) then 
 Deferral days deadlines allow you to specify the maximum number of days after that the user is allowed to defer after the "zero day". As a default, the zero day is automatically set to the date and time when `super` identifies (via local `softwarupdate`) that a restart-required software update is available. You can set multiple deferral days deadlines with one of each type; focus, soft, and hard.
 
 __Days deadline dialog__
-
 ![Days deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/DaysDateDialog.png)
 
 ## Focus Days Deadline
@@ -17,23 +16,18 @@ __Command option disable example:__
 `--focus-days=X`
 
 __Configuration Profile Example:__  
-`<key>FocusDays</key>  
-<string>3</string>`
+`<key>FocusDays</key>`  
+`<string>3</string>`
 
 When used along with the `--soft-days` or `--hard-days` options, logically the `--focus-days` value must always be the least number of days. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Count-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines) that have passed can override the focus days deadline.
 
 You should also consider setting the `--focus-defer` option, otherwise the focus deferral timer is based on [the `--default-defer` timer](https://github.com/Macjutsu/super/wiki/Deferral-Options).
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum focus days deadline by specifying a value of "0":  
-`--focus-days=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum focus days deadline by specifying a value of "0": `--focus-days=0`
 
 ## Soft Days Deadline
 
 The maximum number of deferral days allowed before showing a soft deadline dialog. A soft deadline displays an interactive update restart dialog indicating that no more deferrals are allowed.
-
-__Soft days deadline dialog__
-
-![Soft days deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/SoftDaysDialog.png)
 
 __Command option example:__  
 `--soft-days=5`
@@ -42,21 +36,19 @@ __Command option disable example:__
 `--soft-days=X`
 
 __Configuration Profile Example:__  
-`<key>SoftDays</key>  
-<string>5</string>`
+`<key>SoftDays</key>`  
+`<string>5</string>`
 
 When used along with the `--focus-days` or `--hard-days` options, logically the `--soft-days` value must always be more than the `--focus-days` value and less than the `--hard-days` value. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Count-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines) that have passed can override the soft days deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft days deadline by specifying a value of "0":  
-`--soft-days=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum soft days deadline by specifying a value of "0": `--soft-days=0`
+
+__Soft days deadline dialog__
+![Soft days deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/SoftDaysDialog.png)
 
 ## Hard Days Deadline
 
 The maximum number of days allowed before before the computer automatically restarts for updates without asking the user for approval. However, the user is notified that a restart is pending.
-
-__Hard days deadline notification__
-
-![Hard days deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardDaysNotification.png)
 
 __Command option example:__  
 `--hard-days=7`
@@ -65,20 +57,21 @@ __Command option disable example:__
 `--hard-days=X`
 
 __Configuration Profile Example:__  
-`<key>HardDays</key>  
-<string>7</string>`
+`<key>HardDays</key>`  
+`<string>7</string>`
 
 When used along with the `--focus-days` or `--soft-days` options, logically the `--hard-days` value must always be the most number of days. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Count-Deadlines) or [date deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines) that have passed can override the soft days deadline.
 
-When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard days deadline by specifying a value of "0":  
-`--hard-days=0`
+When using [test mode](https://github.com/Macjutsu/super/wiki/Test-Mode), you can simulate being past the maximum hard days deadline by specifying a value of "0": `--hard-days=0`
+
+__Hard days deadline notification__
+![Hard days deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardDaysNotification.png)
 
 ## Apple Silicon User Authentication
 
 On Mac computers with Apple silicon, [if no update credentials are provided for enforcement](https://github.com/Macjutsu/super/wiki/Requirements), then the user is prompted for their local password even if a soft or hard days deadline has passed.
 
 __Days deadline user authentication dialog__
-
 ![Days deadline user authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthDaysDialog.png)
 
 ## Manual zero day override
@@ -88,11 +81,14 @@ Instead of having the days deadline counter automatically select the day zero da
 __Command option example:__  
 `--zero-day=2022-09-01:12:00`
 
-__Configuration Profile Example:__  
-`<key>ZeroDay</key>  
-<string>2022-09-01:12:00</string>`
+__Command option disable example:__  
+`--zero-day=X`
 
- Note that you need to manually update this value every time you want to set a new day zero. To return the default of an automatically selected zero day use a value of "X": `--zero-day=X`
+__Configuration Profile Example:__  
+`<key>ZeroDay</key>`  
+`<string>2022-09-01:12:00</string>`
+
+__Note that you need to manually update this value every time you want to set a new day zero.__
 
 ## Restart All Deferral Days Counters
 
@@ -110,4 +106,4 @@ Delete all locally set maximum days deadlines and manual day zero date, thus ret
 __Command option example:__  
 `--delete-days`
 
-This option can not be set via [a MDM configuration profile](https://github.com/Macjutsu/super/wiki/Configure-Settings). However, any other deferral count deadline options that are specified via a MDM configuration profile remain in effect.
+This option can not be set via a MDM configuration profile. However, any other deferral count deadline options that are specified via a MDM configuration profile remain in effect.
