@@ -15,9 +15,18 @@ Delete all locally saved non-credential options, thus returning `super` to its d
 __Command option examples:__  
 `--reset-super` or `-x` or `-X`
 
-Resetting `super` can be especially useful after exploring features and options in test mode or upgrading to a newer version of `super`. You can also use this option along with the [`--delete-accounts` option to delete any saved update credentials](https://github.com/Macjutsu/super/wiki/Local-Update-Credentials). In addition, you can use the `--reset-super` option along with [the `--skip-updates` option to fully disable any active or deferred `super` update workflows](https://github.com/Macjutsu/super/wiki/Update-Upgrade-Restart). With this combination of options, the `super` workflow delets any local `super` settings, kills any existing `super` processes, and deletes the `super` LaunchDaemon.
+Resetting `super` can be especially useful after exploring features and options in test mode or upgrading to a newer version of `super`. ## Reset Local `super` Settings
 
-This option to reset `super` can not be set via a MDM configuration profile. However, any other options that are specified via a MDM configuration profile reamin in effect, as documented later on this page.
+Delete all locally saved non-credential options, thus returning `super` to its defaults.
+
+__Command option examples:__  
+`--reset-super` or `-x` or `-X`
+
+Sometimes the `super` preferences file may contain settings that are causing unexpected results, so resetting these settings can help resolve issues. For example, if you make changes to `super` settings via a MDM configuration profile, consider also using the `--reset-super` option to clear any locally cached `super` options that may cause conflicts.
+
+You can also use this option along with [the `--delete-accounts` option to delete any saved update credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials#delete-all-update-credentials). In addition, you can use the `--reset-super` option along with [the `--skip-updates` option to fully disable any active or deferred `super` update workflows](https://github.com/Macjutsu/super/wiki/Update-Upgrade-Restart#skip-all-updates). With this combination of options, the `super` workflow deletes any local `super` settings, kills any existing `super` processes, and deletes the `super` LaunchDaemon.
+
+This option can not be set via a MDM configuration profile. However, any other deferral options that are specified via [a `super` MDM configuration profile](https://github.com/Macjutsu/super/wiki/Configure-Settings#mdm-configuration-profile) remain in effect.
 
 ## MDM Configuration Profile
 
