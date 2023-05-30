@@ -11,16 +11,15 @@ __Command option disable examples:__
 `--test-mode-off` or `-t`
 
 __Configuration profile example:__  
-`<key>TestMode</key>  
-<true/>`
-
-__Test mode via Terminal__
-
-![Test mode via Terminal](https://github.com/Macjutsu/super/blob/main/Images/TestModeTerminal.png)
+`<key>TestMode</key>`  
+`<true/>`
 
 When `super` is in test mode, it does not check for software updates or upgrades. Notifications in test mode only remain open for 10 seconds before `super` moves on with the workflow. However, you can change this duration via the `--test-mode-timeout` option as documented later on this page.
 
 Note that because the test mode workflow does not actually check for available updates or upgrades, all macOS version numbers displayed in test mode are based on the current macOS version of the system.
+
+__Test mode via Terminal__
+![Test mode via Terminal](https://github.com/Macjutsu/super/blob/main/Images/TestModeTerminal.png)
 
 ### Changing Test Mode Behavior
 
@@ -28,25 +27,29 @@ As a default, test mode only simulates the macOS update workflow dialogs and not
 
 - Simulate macOS upgrade workflows:  
 `--test-mode --allow-upgrade`
+
 - Simulate macOS Rapid Security Response update workflows:  
 `--test-mode --allow-rsr-updates`
+
 - Simulate enforcing non-macOS software update workflows:  
 `--test-mode --enforce-non-system-updates`
+
 - Simulate "self servicing" install now workflows:  
 `--test-mode --install-now`
 
 ### Custom Test Mode Timeout
 
-The amount of time in seconds to leave notifications open while in test mode.
+The amount of time in seconds to leave notifications open while in test mode. Using this option overrides the default test mode timeout of 10 seconds.
 
 __Command option example:__  
 `--test-mode-timeout=30`
 
-__Configuration profile example:__  
-`<key>TestModeTimeout</key>  
-<string>30</string>`
+__Command option disable example:__  
+`--test-mode-timeout=X`
 
-Using this option overrides the default test mode timeout of 10 seconds. To return the test mode timeout time to the default of 10 seconds use a value of "X": `--test-mode-timeout=X`
+__Configuration profile example:__  
+`<key>TestModeTimeout</key>`  
+`<string>30</string>`
 
 ## Free Storage Space Validation
 
@@ -54,13 +57,12 @@ Prior to downloading and installing macOS updates or upgrades `super` validates 
 
 If there is not adequate free storage space, and a user is currently logged in, the workflow is paused `super` displays an insufficient storage notification encouraging the user to remove unnecessary items. This also opens the built-in macOS Storage Settings (or Storage Manager on older macOS systems) to assist the user in removing unnecessary items.
 
-__Insufficient storage notification__
-
-![Insufficient storage notification](https://github.com/Macjutsu/super/blob/main/Images/InsufficientStorageNotification.png)
-
 The macOS update workflow remains paused and the notification remains open until there is enough free storage space to continue with the workflow. No countdown is displayed in the notification but this pause in the workflow times out after 3600 seconds (1 hour). You can adjust this timeout as documented later on this page.
 
 If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient free storage space then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior).
+
+__Insufficient storage notification__
+![Insufficient storage notification](https://github.com/Macjutsu/super/blob/main/Images/InsufficientStorageNotification.png)
 
 ### Free Storage Space Testing Overrides
 
@@ -69,47 +71,47 @@ Override the default automatically calculated free storage space requirements in
 __Command option example for macOS updates:__  
 `--free-space-update=100`
 
+__Command option example for macOS upgrades:__  
+`--free-space-upgrade=100`
+
+__Command option disable example for macOS updates:__  
+`--free-space-update=X`
+
+__Command option disable example for macOS upgrades:__  
+`--free-space-upgrade=X`
+
 __Configuration profile example for macOS updates:__  
 `<key>FreeSpaceUpdate</key>  
 <string>100</string>`
 
-__Command option example for macOS upgrades:__  
-`--free-space-upgrade=100`
-
 __Configuration profile example for macOS upgrades:__  
-`<key>FreeSpaceUpgrade</key>  
-<string>100</string>`
+`<key>FreeSpaceUpgrade</key>`  
+`<string>100</string>`
 
 You can set the free storage space overrides to any whole number (representing gigabytes required) including very large numbers to easily test the insufficient storage notification. While changing the default free space storage size is useful for testing workflows it is not recommend for production.
 
-To return the free storage space requirements to their default automatic settings use a value of "X": `--free-space-update=X`, `--free-space-upgrade=X`
-
 ### Free Storage Space Notification Timeout
 
-Override the default free storage space timeout which is set to 3600 seconds (1 hour) via the `$freeSpaceTimeoutSECONDS` script parameter.
+Override the default free storage space timeout which is set to 3600 seconds (1 hour) via the `$freeSpaceTimeoutSECONDS` script parameter. Times less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly.
 
 __Command option example:__  
 `--free-space-timeout=1800`
 
+__Command option disable example:__  
+`--free-space-timeout=X`
+
 __Configuration profile example:__  
-`<key>FreeSpaceTimeout</key>  
-<string>1800</string>`
-
-Times less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly.
-
-To return the free storage space timeout to its original setting of 3600 seconds (1 hour) use a value of "X": `--free-space-timeout=X`
+`<key>FreeSpaceTimeout</key>`  
+`<string>1800</string>`
 
 ## Battery Level Validation
 
 For portable Mac computers `super` validates that the system is either connected to a power adapter or that the battery is more than 50% charged before attempting to install macOS updates. If the battery is below 50%, and a user is currently logged in, the workflow is paused and `super` displays an insufficient power notification encouraging the user to attach the computer to a power adapter.
 
-__Insufficient power notification__
-
-![Insufficient power notification](https://github.com/Macjutsu/super/blob/main/Images/InsufficientPowerNotification.png)
-
 The macOS update workflow remains paused and the notification remains open until the user connects a power adapter. No countdown is displayed in the notification but this pause in the workflow times out after 3600 seconds (1 hour). You can adjust this timeout as documented later on this page.
 
 If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient battery power then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior).
+
 
 ### Battery Level Testing Override
 
