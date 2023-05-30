@@ -95,4 +95,4 @@ Delete all locally set deferral options, resulting in only the default and error
 __Command option example:__  
 `--delete-deferrals`
 
-This option can not be set via a MDM configuration profile. However, any other deferral options that are specified via a MDM configuration profile remain in effect.
+This option can not be set via a MDM configuration profile. However, any other deferral options that are specified via [a `super` MDM configuration profile](https://github.com/Macjutsu/super/wiki/Configure-Settings#mdm-configuration-profile) remain in effect.
