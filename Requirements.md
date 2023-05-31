@@ -14,5 +14,6 @@ S.U.P.E.R.M.A.N. (or just `super`) enforces macOS updates and upgrades via multi
 
 ### If no credentials are provided to`super` then macOS updates and upgrades can not be enforced on Mac computers with Apple silicon. In this case `super` prompts the user to provide their local account password.
 
-__User authentication dialog__
+__Apple silicon user authentication dialog__
+
 ![User authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthExample.png)
