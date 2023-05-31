@@ -171,17 +171,24 @@ __It's important to understand that while you can adjust these workflow timeouts
 Workflow timeouts that can be manually adjusted in the `super` script include;
 - The number of seconds to timeout various workflow startup processes if no progress is reported:
 `initialStartTimeoutSECONDS=120`
+
 - The number of seconds to timeout the macOS 11+ softwareupdate download/prepare workflow if no progress is reported:
 `softwareUpdateTimeoutSECONDS=1200`
+
 -The number of seconds to timeout the macOS 10.x softwareupdate download/prepare workflow if no progress is reported:
 `softwareUpdateLegacyTimeoutSECONDS=3600`
+
 - The number of seconds to timeout the softwareupdate recommended (non-system) update workflow if no progress is reported:
 `softwareUpdateRecommendedTimeoutSECONDS=600`
+
 -The number of seconds to timeout the macOS installer download workflow if no progress is reported:
 `macOSInstallerDownloadTimeoutSECONDS=300`
+
 -The number of seconds to timeout the macOS installation workflow if no progress is reported:
 `macOSInstallerTimeoutSECONDS=600`
+
 - The number of seconds to timeout MDM commands if no response is reported:
 `mdmTimeoutSECONDS=300`
+
 - The number of seconds to timeout the MDM download/prepare workflow if no progress is reported:
 `mdmWorkflowTimeoutSECONDS=600`
