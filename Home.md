@@ -34,7 +34,9 @@ S.U.P.E.R.M.A.N. (or just `super`) is an open source script that provides admini
 ## Screenshots
 
 __Update dialog with multiple deadlines and pop-up deferral choice__
+
 ![Update dialog example](https://github.com/Macjutsu/super/blob/main/Images/UpdateExample.png)
 
 __Restart notification__
+
 ![Restart notification example](https://github.com/Macjutsu/super/blob/main/Images/RestartExample.png)
