@@ -24,6 +24,7 @@ __DO NOT DEPLOY the "all options" examples as is. It is for example only and con
 The ".plist" examples need to be inserted into a new MDM configuration profile payload, whereas the ".mobileconfig" examples are already complete. Consult with the [Jamf Pro documentation](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Computer_Configuration_Profiles.html) for details regarding importing custom configuration profile settings.
 
 __Custom configuration profile in Jamf Pro__
+
 ![Custom configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/JamfProCustomConfigProfile.png)
 
 ### Profile Payload For The [Jamf Pro API Service Account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials)
@@ -33,6 +34,7 @@ To harden the security profile of [the Jamf Pro API service account](https://git
 As you can see, the Jamf Pro ID setting `JSSID` is part of the same `com.macjutsu.super` preference domain used for all other managed `super` settings. Obviously this setting can ride along with the rest of the `super` settings the same configuration payload.
 
 __Computer JSSID configuration profile in Jamf Pro__
+
 ![Computer JSSID configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/JamfProIDConfigProfile.png)
 
 ### Profile Payload For [Creating a `super` Service Account](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials)
@@ -42,7 +44,9 @@ If you want `super` to [create a local service account](https://github.com/Macju
 Again, the `super` repository contains a complete [example MDM Configuration Profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Super-Service-Account-Jamf-Pro-PPPC.mobileconfig) to allow Jamf Pro to create the `super` service account. After the creation of the local `super` service account on the system, you can remove this configuration payload.
 
 __PPPC configuration profile in Jamf Pro__
+
 ![PPPC configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/JamfProPPPCConfigProfile1.png)
+
 ![PPPC configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/JamfProPPPCConfigProfile2.png)
 
 ## Jamf Pro Policy
@@ -51,6 +55,9 @@ The Jamf Pro Policy to deploy `super` only needs the script as-is but you should
 
 You can only pass in one `super` option per Policy Script Parameter. Thus, if you want to deploy more than eight `super` options you must also deploy a MDM configuration profile as documented previously on this page.
 
+__A `super` Policy in Jamf Pro__
+
+![A `super` Policy in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/JamfProPolicy.png)
 
 ## Jamf Pro Deployment Best Practices
 
