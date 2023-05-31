@@ -37,6 +37,6 @@ __Update dialog with multiple deadlines and pop-up deferral choice__
 
 ![Update dialog example](https://github.com/Macjutsu/super/blob/main/Images/UpdateExample.png)
 
-__Restart notification__
+__A macOS update restart notification__
 
-![Restart notification example](https://github.com/Macjutsu/super/blob/main/Images/RestartExample.png)
+![A macOS update restart notification](https://github.com/Macjutsu/super/blob/main/Images/RestartExample.png)
