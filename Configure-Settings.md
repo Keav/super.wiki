@@ -4,18 +4,11 @@ Once you have figured out which `super` options you prefer, you can deploy the s
 
 The `super` script automatically installs itself (and various other accoutrements) anytime it's ran from outside its working folder /Library/Management/super/. This installation location is acceptable for most administrators so there is not a `super` option to modify this default path. However, because `super` is a `bash` script, you can easily modify the `superFOLDER="/Library/Management/super"` parameter via any text editor prior to running or deploying `super`.
 
-After installation `super` maintains a settings a settings file similar to a regular application. This means that many `super` options passed in via command line or script are automatically saved the first time you use them. For example, you only need to use the `--test-mode` option once. After that, every time you run `super` it remains in test mode until you disable it. To disable test mode you use the `--test-mode-off` option. You can find out more about `super` [test mode here](https://github.com/Macjutsu/super/wiki/Test-Options).
+After installation `super` maintains a settings a settings file similar to a regular application. This means that many `super` options passed in via command line or script are automatically saved the first time you use them. For example, you only need to use the `--test-mode` option once. After that, every time you run `super` it remains in test mode until you disable it. To disable test mode you use the `--test-mode-off` option. You can find out more about `super` [test mode here](https://github.com/Macjutsu/super/wiki/Testing-And-Validation).
 
 The `super` settings file default location is /Library/Management/super/com.macjutsu.super.plist. While you can technically edit this settings file directly, you should avoid this and simply use the built-in `super` options.
 
 ## Reset Local `super` Settings
-
-Delete all locally saved non-credential options, thus returning `super` to its defaults.
-
-__Command option examples:__  
-`--reset-super` or `-x` or `-X`
-
-Resetting `super` can be especially useful after exploring features and options in test mode or upgrading to a newer version of `super`. ## Reset Local `super` Settings
 
 Delete all locally saved non-credential options, thus returning `super` to its defaults.
 
