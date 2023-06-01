@@ -2,7 +2,7 @@ At this time `super` does not contain any language localizations beyond US Engli
 
 ## Customizing Dialog and Notification Language
 
-You can customize the display language used by `super` for dialogs and notifications by modifying the parameters in the `setDisplayLanuage()` script function.
+You can customize the display language used by `super` for dialogs and notifications by modifying the parameters in the `setDisplayLanguage()` script function.
 
 * The text of the "Restart", "Defer", and "OK" buttons each have their own script parameter.
 * The text of time descriptors "Minutes", "Hour", "Hours", "Days" each have their own script parameter.
@@ -28,7 +28,7 @@ You can customize the display language used by `super` for dialogs and notificat
 
 ## Customizing Other Text Items
 
-There are a variety of other script parameters that affect language outside of the `setDisplayLanuage()` script function that you may find it useful to modify.
+There are a variety of other script parameters that affect language outside of the `setDisplayLanguage()` script function that you may find it useful to modify.
 
 * In the `setDefaults()` script function you can find:
 	* All the default file names and folder paths used by `super`.
