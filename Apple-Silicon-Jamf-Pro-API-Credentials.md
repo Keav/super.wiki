@@ -26,8 +26,9 @@ __Jamf Pro Policy Script Parameters example:__
 
 The default Jamf Pro privileges required for the Jamf Pro API account are as follows:
 
-* Jamf Pro Server Objects > Computers Create
-* Jamf Pro Server Objects > Computers Read (can be avoided via MDM Configuration Profile)
+* Jamf Pro Server Objects > Computers > Create
+* Jamf Pro Server Objects > Computers > Read (can be avoided via [MDM configuration profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Jamf-Pro-ID-Only-Example-com.macjutsu.super.plist))
+* __Jamf Pro 10.47 and newer:__ Jamf Pro Server Objects > Managed Software Update Plans > Create, Read, Update
 * Jamf Pro Server Actions > Send Computer Remote Command to Download and Install macOS Update
 
 __Jamf Pro API privileges__
