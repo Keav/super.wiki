@@ -99,7 +99,7 @@ The option to display silently is not possible when using `jamfHelper` on older 
 
 ## Prefer `jamfHelper` Dialogs and Notifications
 
-For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), prefer using `jamfHelper` over [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications.
+For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), use `jamfHelper` instead of [IBM Notifier](https://github.com/IBM/mac-ibm-notifications) for update dialogs and notifications.
 
 __Command option examples:__  
 `--prefer-jamf-helper` or `-J`
@@ -113,4 +113,4 @@ __Configuration profile example:__
 
 This can be helpful when using [test mode](https://github.com/Macjutsu/super/wiki/Testing-And-Validation) to simulate how update dialogs and notifications appear on systems that don't have IBM Notifier. Older systems (macOS 10.14 and earlier) are not compatible with IBM Notifier. Network issues can also prevent `super` from being able to automatically install a valid copy of IBM Notifier.
 
-However, `jamfHelper` is limited in functionality compared to IBM Notifier (the default for `super`). Functions that are not possible when using `jamfHelper` include; `--display-silently`, `--help-button`, `--warning-button`, all `--display-accessory` options, and the ability to show the Apple Silicon user authentication dialog.
+### However, `jamfHelper` is limited in functionality compared to IBM Notifier (the default for `super`). Functions that are not possible when using `jamfHelper` include; `--display-silently`, `--help-button`, `--warning-button`, all `--display-accessory` options, and the ability to show the Apple Silicon user authentication dialog.
