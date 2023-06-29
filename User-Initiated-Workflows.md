@@ -34,7 +34,7 @@ __Command option disable examples:__
 `--only-download-off` or `-o`
 
 __Configuration profile example:__  
-`<key>InstallNow</key>`  
+`<key>OnlyDownload</key>`  
 `<true/>`
 
 This `super` option is designed to work along with the `--install-now` option to significantly reduce the user experience wait time for user-initiated macOS update workflows.
