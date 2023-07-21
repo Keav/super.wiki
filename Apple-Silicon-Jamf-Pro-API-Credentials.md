@@ -31,6 +31,8 @@ The default Jamf Pro privileges required for the Jamf Pro API account are as fol
 * __Jamf Pro 10.47 and newer:__ Jamf Pro Server Objects > Managed Software Update Plans > Create, Read, Update
 * Jamf Pro Server Actions > Send Computer Remote Command to Download and Install macOS Update
 
+__At this time `super` does not support the [Jamf Pro 10.48 or later "new software updates experience BETA"](https://learn.jamf.com/bundle/jamf-pro-release-notes-current/page/New_Features_and_Enhancements.html). Stay tuned for future versions of `super` that do!__
+
 __Jamf Pro API privileges__
 
 ![Jamf Pro API privileges](https://github.com/Macjutsu/super/blob/main/Images/JamfProUserPrivileges.png)
