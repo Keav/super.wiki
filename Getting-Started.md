@@ -1,12 +1,12 @@
 The best way to get started with S.U.P.E.R.M.A.N. (or just `super`) is to use it locally via command line. This allows you to try different `super` options and view the `super.log` feedback in real time.
 
-## Run `super` Locally
+## Install `super` Locally
 
 1. Download the main version `super` [from here](https://github.com/Macjutsu/super/blob/main/super), or a potentially newer version from the [releases page](https://github.com/Macjutsu/super/releases).
 2. Give the downloaded `super` script file the appropriate execute permissions: `sudo chmod a+x ~/Downloads/super`
-3. Run `super` with root permissions. If you only want `super` to prepare itself for testing then use the `--usage` option:  
-`sudo ~/Downloads/super --usage`
-4. The `super` script automatically installs itself (and various other accoutrements) anytime it's ran from outside its working folder /Library/Management/super/.
+3. Run `super` with root permissions. If you only want `super` to prepare itself for testing then use the `--test-mode` option:  
+`sudo ~/Downloads/super --test-mode`
+4. The `super` script automatically installs itself (and various other accoutrements) anytime it's ran from outside its default working folder /Library/Management/super/. After a few second you should see the default `super` restart or defer dialog.
 5. After installation, `super` can be started from the command line (Terminal.app) with simply: `sudo super`
 
 __Installing via Terminal__
