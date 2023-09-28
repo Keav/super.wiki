@@ -61,10 +61,10 @@ __Update dialog with pop-up deferral menu__
 The number of seconds to defer if `super` detects an error in the workflow (for example, network or MDM connectivity issues).
 
 __Command option example:__  
-`--Error-defer=7200`
+`--error-defer=7200`
 
 __Command option disable example:__  
-`--Error-defer=X`
+`--error-defer=X`
 
 __Configuration profile example:__  
 `<key>ErrorDefer</key>`  
