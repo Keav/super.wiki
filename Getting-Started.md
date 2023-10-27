@@ -13,7 +13,7 @@ The best way to get started with S.U.P.E.R.M.A.N. (or just `super`) is to test i
 
 __Getting Started__
 
-![Getting Started](https://github.com/Macjutsu/super/blob/4.0.0-beta4/ImagesV4/GettingStarted.png)
+![Getting Started](https://github.com/Macjutsu/super/blob/main/ImagesV4/GettingStarted.png)
 
 ## Getting Started Tips
 
