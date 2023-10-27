@@ -8,25 +8,25 @@
 
 ## Workflow Options
 
-[Update, Upgrade, & Restart](https://github.com/Macjutsu/super/wiki/Update-Upgrade-Restart)
+[Updates and Upgrades](https://github.com/Macjutsu/super/wiki/Updates-and-Upgrades)
 
 [User Initiated Workflows](https://github.com/Macjutsu/super/wiki/User-Initiated-Workflows)
 
-[Apple Silicon Local Credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials)
-
-[Apple Silicon Jamf Pro API Credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials)
+[Alternate Workflows](https://github.com/Macjutsu/super/wiki/Alternate-Workflows)
 
 ## Deferrals and Deadlines
 
 [Deferral Behavior](https://github.com/Macjutsu/super/wiki/Deferral-Behavior)
 
-[Deferral Count Deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Count-Deadlines)
+[Count Deadlines](https://github.com/Macjutsu/super/wiki/Count-Deadlines)
 
-[Deferral Day Deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Days-Deadlines)
+[Days Deadlines](https://github.com/Macjutsu/super/wiki/Days-Deadlines)
 
-[Deferral Date Deadlines](https://github.com/Macjutsu/super/wiki/Deferral-Date-Deadlines)
+[Date Deadlines](https://github.com/Macjutsu/super/wiki/Date-Deadlines)
 
 ## Dialogs and Notifications
+
+[Dialog Timeouts](https://github.com/Macjutsu/super/wiki/Dialog-Timeouts)
 
 [Display Behavior](https://github.com/Macjutsu/super/wiki/Display-Behavior)
 
@@ -34,9 +34,15 @@
 
 [Display Language](https://github.com/Macjutsu/super/wiki/Display-Language)
 
+## Apple Silicon Authentication
+
+[Apple Silicon Local Credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials)
+
+[Apple Silicon Jamf Pro API Credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials)
+
 ## Test and Troubleshoot
 
-[Testing and Validation](https://github.com/Macjutsu/super/wiki/Testing-And-Validation)
+[Testing and Validation](https://github.com/Macjutsu/super/wiki/Testing-and-Validation)
 
 [Troubleshooting](https://github.com/Macjutsu/super/wiki/Troubleshooting)
 

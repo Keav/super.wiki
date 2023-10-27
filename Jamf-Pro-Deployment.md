@@ -67,9 +67,9 @@ Here are a few tips to get the most of `super` when deploying via Jamf Pro:
 
 * Avoid adding an inventory collection to your `super` Policy. This is to prevent an issue where the `softwareupdate` process hangs when multiple processes (the `jamf` binary and `super`) are simultaneously asking for a list of updates.
 
-* You can have a Policy run `super` on a regular schedule or you can use the `--recheck-defer` option in `super`, or you can use a combination of both methods.
+* The default `super` workflow automatically relaunches itself. However, if you desire greater control over how often `super` relaunches itself you can have a Jamf Pro Policy relaunch `super` as well.
 
-* To only install `super` locally (and not start any updates) via Policy, use the `--skip-updates` option in the Policy Script Parameters. Then when you are ready to start the `super` update workflow change the option to `--skip-updates-off` and have the Policy run again.
+* The correct number of settings in a `super` configuration profile is the least required for your organization. For example, it's unnecessary to add any "false" settings because that is already the default for any true/false option.
 
 * If you make changes to `super` settings via configuration profile, consider also using the `--reset-super` option in Policy Script Parameters to clear any locally cached `super` options that may cause conflicts.
 
