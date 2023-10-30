@@ -4,7 +4,7 @@ For Mac computers with Apple silicon on macOS 11.5 or later, `super` supports a 
 
 Alternately, for Mac computers with Apple silicon, `super` also supports more reliable and performant workflows that update via [local update credentials](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials).
 
-__Only one Apple silicon authentication method is allowed at a time. If you specify multiple authentication methods then the priority order is as follows; local end user's password, then an existing local account, then the local `super` service account, Jamf Pro API client/secret credentials, and finally Jamf Pro API username/password credentials.__
+__Only one Apple silicon authentication method is allowed at a time. If you specify multiple authentication methods then only one will be saved via the priority order as follows; local end user's password, then an existing local account, then the local `super` service account, Jamf Pro API client/secret credentials, and finally Jamf Pro API username/password credentials.__
 
 __If you are aware of another MDM service that can push macOS software update commands via a public API, then please [submit an Issue](https://github.com/Macjutsu/super/issues) for consideration in a future version of `super`.__
 
