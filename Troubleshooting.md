@@ -55,7 +55,7 @@ Further, when `super` is run with the `--verbose-mode` option, update credential
 
 ## Reset Local `super` Settings
 
-Delete all locally saved non-credential options, thus returning `super` to its defaults.
+Delete all locally saved options, except for any previously saved authentication options. Thus returning all non-authentication options to their default setting.
 
 __Command option examples:__  
 `--reset-super` or `-x` or `-X`
