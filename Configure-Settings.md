@@ -18,7 +18,7 @@ __Command option examples:__
 
 Sometimes the `super` preferences file may contain settings that are causing unexpected results, so resetting these settings can help resolve issues. For example, if you make changes to `super` settings via a MDM configuration profile, consider also using the `--reset-super` option to clear any locally cached `super` options that may cause conflicts.
 
-You can also use this option along with the [`--workflow-disable-update-check`](https://github.com/Macjutsu/super/wiki/Alternate-Workflows) and [`--auth-delete-all`](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials) options to fully disable any active or deferred `super` update workflows. With this combination of options, the `super` workflow deletes any local `super` settings, kills any existing `super` processes, deletes any saved credentials, and deletes the `super` LaunchDaemon.
+You can also use this option along with the [`--workflow-disable-update-check`](https://github.com/Macjutsu/super/wiki/Alternate-Workflows) and [`--auth-delete-all`](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials) options to fully disable any active or deferred `super` update workflows. With this combination of options, the `super` workflow deletes any local `super` settings, kills any existing `super` processes, deletes any saved credentials, and disables the `super` LaunchDaemon.
 
 This option can not be set via a MDM configuration profile. However, any other deferral options that are specified via [a `super` MDM configuration profile](https://github.com/Macjutsu/super/wiki/Configure-Settings#mdm-configuration-profile) remain in effect.
 
