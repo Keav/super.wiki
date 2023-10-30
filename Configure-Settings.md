@@ -11,7 +11,7 @@ The `super` settings file default location is /Library/Management/super/com.macj
 
 ## Reset Local `super` Settings
 
-Delete all locally saved non-credential options, thus returning `super` to its defaults.
+Delete all locally saved non-credential options, thus returning all non-credential options to their default setting. 
 
 __Command option examples:__  
 `--reset-super` or `-x` or `-X`
