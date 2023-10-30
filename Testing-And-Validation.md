@@ -121,7 +121,7 @@ You can set the battery level override to any whole number (representing battery
 
 ## Reset Local `super` Settings
 
-Delete all locally saved non-credential options, thus returning `super` to its defaults.
+Delete all locally saved options, except for any previously saved authentication options. Thus returning all non-authentication options to their default setting.
 
 __Command option examples:__  
 `--reset-super` or `-x` or `-X`
