@@ -49,7 +49,7 @@ __Update dialog with pop-up deferral menu__
 The number of minutes to defer automatically if the user has enabled Focus/Do Not Disturb or when a process has requested that the display not go to sleep (for example, during an active meeting).
 
 __Command option example:__  
-`--deferral-timer-focus=7200`
+`--deferral-timer-focus=120`
 
 __Command option disable example:__  
 `--deferral-timer-focus=X`
