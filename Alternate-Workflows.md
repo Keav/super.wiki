@@ -91,7 +91,7 @@ __Command option disable example:__
 `--workflow-restart-without-updates-off`
 
 __Configuration profile example:__  
-`<key>WorkflowDisableRelaunch</key>`  
+`<key>WorkflowRestartWithoutUpdates</key>`  
 `<true/>`
 
 __DO NOT USE this option if you want to perform macOS updates or upgrades. This option is literally designed for the case when you do not want to perform a macOS update but you still want to enforce a system restart.__
