@@ -33,7 +33,7 @@ __Configuration profile example:__
 `<key>WorkflowOnlyDownload</key>`  
 `<true/>`
 
-This `super` option is designed to work along with the `--workflow-install-now` option to significantly reduce the user experience wait time for user-initiated macOS update or upgrade workflows. However, it's important to note that this workflow does not set the automatic zero day date.
+This `super` option is designed to work along with the `--workflow-install-now` option to significantly reduce the wait time for user-initiated macOS update or upgrade workflows. However, it's important to note that this workflow does not set the automatic zero day date.
 
 For computers managed by [Jamf Pro](https://www.jamf.com/products/jamf-pro/), the `super` workflow also automatically collects inventory after the macOS update or upgrade has been successfully downloaded. This feature can be used along with [a `super` downloaded status Jamf Pro inventory Extension Attribute script](https://github.com/Macjutsu/super/blob/main/Super-Friends/super-Downloaded-macOS-Jamf-Pro-EA.sh) to enable further automation.
 
