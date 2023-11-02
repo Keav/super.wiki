@@ -27,7 +27,7 @@ __Command option example:__
 `--workflow-only-download`
 
 __Command option disable example:__  
-`--workflow-only-download`
+`--workflow-only-download-off`
 
 __Configuration profile example:__  
 `<key>WorkflowOnlyDownload</key>`  
