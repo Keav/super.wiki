@@ -89,35 +89,35 @@ There can only be one display accessory type for all dialogs. The following disp
 The second required display accessory option specifies a local path or web URL to a file with the content to be shown in dialogs.
 
 __Command option example for local path:__  
-`--display-accessory-default=/Library/Management/Dialog.html`
+`--display-accessory-default-file=/Library/Management/Dialog.html`
 
 __Command option example for URL:__  
-`--display-accessory-default=https://example.com/Dialog.html`
+`--display-accessory-default-file=https://example.com/Dialog.html`
 
 __Command option disable example:__  
-`--display-accessory-default=X`
+`--display-accessory-default-file=X`
 
 __Configuration profile example for URL:__  
-`<key>DisplayAccessoryDefault</key>`  
+`<key>DisplayAccessoryDefaultFile</key>`  
 `<string>https://example.com/Dialog.html</string>`
 
 __Configuration profile example for local path:__  
-`<key>DisplayAccessoryDefault</key>`  
+`<key>DisplayAccessoryDefaultFile</key>`  
 `<string>/Library/Management/Dialog.html</string>`
 
 There are multiple display accessory content path options available if you want to show different content for specific dialogs:
 
 - The default display accessory content unless otherwise specified by another option:  
-`--display-accessory-default=/local/path or URL`
+`--display-accessory-default-file=/local/path or URL`
 
 - Display accessory content only when performing macOS __updates__:  
-`--display-accessory-update=/local/path or URL`
+`--display-accessory-update-file=/local/path or URL`
 
 - Display accessory content only when performing macOS __upgrades__:  
-`--display-accessory-upgrade=/local/path or URL`
+`--display-accessory-upgrade-file=/local/path or URL`
 
 - Display accessory content only when showing the Apple silicon user authentication dialog:  
-`--display-accessory-user-auth=/local/path or URL`
+`--display-accessory-user-auth-file=/local/path or URL`
 
 If a local path or web URL can not be found then the display accessory is not shown. Also, when deploying `super` using the command line, if the local path contains any special characters or spaces then you should surround the text with single `'` quotes. However, when deploying `super` using a [Jamf Pro Policy with Script Parameters](https://github.com/Macjutsu/super/wiki/Jamf-Pro-Deployment#jamf-pro-policy) do not use single quotes.
 
