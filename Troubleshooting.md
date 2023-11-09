@@ -53,6 +53,8 @@ Useful information in the verbose mode super.log includes; the values of interna
 
 Further, when `super` is run with the `--verbose-mode` option, update credential passwords are also displayed in the command line but are not be saved to the super.log file on disk. This obviously helps identify password-related issues.
 
+### Avoid widespread deployment of the `--verbose-mode` option in a production environment as it creates very large log files. This mode is designed specifically for troubleshooting isolated issues.
+
 ## Reset Local `super` Settings
 
 Delete all locally saved options, except for any previously saved authentication options. Thus returning all non-authentication options to their default setting.
