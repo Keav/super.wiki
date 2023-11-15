@@ -74,7 +74,7 @@ __Command option example for macOS updates:__
 `--test-storage-update=1000`
 
 __Command option example for macOS upgrades:__  
-`--free-space-upgrade=1000`
+`--test-space-upgrade=1000`
 
 __Command option disable example for macOS updates:__  
 `--test-storage-upgrade=X`
