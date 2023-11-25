@@ -65,7 +65,7 @@ Here are a few tips to get the most of `super` when deploying via Jamf Pro:
 
 * When deployed via Policy, `super` always (re)installs itself. So to update `super` itself to a new version simply make your `super` Policy run again with an updated version of the script.
 
-* Avoid adding an inventory collection to your `super` Policy. This is to prevent an issue where the `softwareupdate` process hangs when multiple processes (the `jamf` binary and `super`) are simultaneously asking for a list of updates.
+* Avoid adding an inventory collection to your `super` Policy if you have also enabled the "Collect available software updates" option in the Jamf Pro inventory collection settings. This is to prevent an issue where the `softwareupdate` process hangs when multiple processes (the `jamf` binary and `super`) are simultaneously asking for a list of updates.
 
 * The default `super` workflow automatically relaunches itself. However, if you desire greater control over how often `super` relaunches itself you can have a Jamf Pro Policy relaunch `super` as well.
 
