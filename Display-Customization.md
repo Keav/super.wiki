@@ -151,10 +151,10 @@ __Configuration profile examples for text:__
 
 __Configuration profile examples for URL:__  
 `<key>DisplayHelpButtonString</key>`  
-`<string>hhttps://support.apple.com/en-us/HT201222</string>`
+`<string>https://support.apple.com/en-us/HT201222</string>`
 
 `<key>DisplayWarningButtonString</key>`  
-`<string>hhttps://support.apple.com/en-us/HT201222</string>`
+`<string>https://support.apple.com/en-us/HT201222</string>`
 
 You can specify just one button or both help and warning buttons at the same time. If you specify a plain text string then a pop-up appears when the user selects a button. Conversely, if you specify a URL it opens in the appropriate default helper application. Supported URL types are; http://, https://, mailto:, and jamfselfservice://.
 
