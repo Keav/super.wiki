@@ -96,19 +96,31 @@ The `super` workflow "watches" these logs to determine status. For example, if y
 
 Again, example `super` logs of successful workflow results can be [found here](https://github.com/Macjutsu/super/tree/main/Example-Logs).
 
-### asu-list.log
+### mdmclient-list.log
 
-Results of the last `softwareupdate --list` command which should show the list of all available Apple software updates. Further, systems with macOS 12.3 or newer also show any available macOS upgrades here.
+Results of the last `/usr/libexec/mdmclient AvailableOSUpdates` command which generates structured JSON and XML text of all available Apple software updates including full macOS installers and security updates that are not otherwise exposed via the `softwareupdate` command.
 
 This is one of the few log files that does not maintain a history, as it only shows the most recent list of available Apple software updates.
 
-### installer-list.log
+### msu-list.log
 
-Results of the last `mist-cli` command which should show the list of all available macOS upgrade installers. This list is only generated if the `--install-macos-major-upgrades` option is enabled and the workflow requires a macOS installer. Newer macOS systems do not require installers to upgrade.
+Results of the last `softwareupdate --list` command which should show the list of all available Apple software updates. This log is only generated if the results of the mdm-client.list indicate there is an available macOS update or upgrade. Further, systems with macOS 12.3 or newer also show any available macOS upgrades here.
+
+This is one of the few log files that does not maintain a history, as it only shows the most recent list of available Apple software updates.
+
+### macos-installers-list.log
+
+Results of the last `mist-cli` command which should show the list of all available macOS upgrade installers. This log is only generated if the `--install-macos-major-upgrades` option is enabled and the workflow requires a macOS installer. Newer macOS systems do not require installers to upgrade.
 
 This is one of the few log files that does not maintain a history, as it only shows the most recent list of available macOS upgrade installers.
 
-### asu-workflow.log
+### sofa-macos-data-feed.json
+
+Results of the last download of the [Mac Admins SOFA macOS structured JSON feed](https://sofa.macadmins.io). This is used to determine macOS release dates when the `--schedule-zero-date-release` option is enabled and there is an available macOS update or upgrade.
+
+This is one of the few log files that does not maintain a history, as it only shows the most recentnSOFA macOS structured JSON feed.
+
+### msu-workflow.log
 
 A history of the results of all "non-list" `softwareupdate` commands.
 

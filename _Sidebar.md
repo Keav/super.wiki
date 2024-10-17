@@ -6,9 +6,13 @@
 
 [Getting Started](https://github.com/Macjutsu/super/wiki/Getting-Started)
 
-## Workflow Options
+## Installation Options
 
-[Updates and Upgrades](https://github.com/Macjutsu/super/wiki/Updates-and-Upgrades)
+[macOS Updates and Upgrades](https://github.com/Macjutsu/super/wiki/macOS-Updates-and-Upgrades)
+
+[Install Non-System Items](https://github.com/Macjutsu/super/wiki/Install-Non-System-Items)
+
+## Workflow Options
 
 [User Initiated Workflows](https://github.com/Macjutsu/super/wiki/User-Initiated-Workflows)
 
@@ -23,6 +27,12 @@
 [Days Deadlines](https://github.com/Macjutsu/super/wiki/Days-Deadlines)
 
 [Date Deadlines](https://github.com/Macjutsu/super/wiki/Date-Deadlines)
+
+##  Scheduling Options
+
+[Workflow Schedule Behavior](https://github.com/Macjutsu/super/wiki/Workflow-Schedule-Behavior)
+
+[Scheduled Install](https://github.com/Macjutsu/super/wiki/Scheduled-Install)
 
 ## Dialogs and Notifications
 
@@ -45,6 +55,8 @@
 [Testing and Validation](https://github.com/Macjutsu/super/wiki/Testing-and-Validation)
 
 [Troubleshooting](https://github.com/Macjutsu/super/wiki/Troubleshooting)
+
+[macOS Software Update History](https://github.com/Macjutsu/super/wiki/macOS-Software-Update-History)
 
 ## Deployment
 

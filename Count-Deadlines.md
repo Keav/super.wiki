@@ -2,9 +2,6 @@ If there is no actively logged in user (the system is at the login window) then 
 
 Count deadlines allow you to specify the maximum number of deferrals allowed. There are three types of count deadlines; focus, soft, and hard. You can set a focus count deadline along with a soft count deadline or a hard count deadline. In other words, you can not have both a soft count deadline and a hard count deadline at the same time.
 
-__Count deadline dialog__
-![Count deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/CountDialog.png)
-
 ## Focus Count Deadline
 
 The maximum number of automatic deferrals allowed if the system is in user-enabled Focus/Do Not Disturb or when a process has requested that the display not go to sleep (for example, during an active meeting). Once the focus count deadline has been met, the update restart dialogs always appear even if the user is in Focus/Do Not Disturb.
@@ -45,8 +42,13 @@ If you also use the `--deadline-count-focus` option then it's deadline count mus
 When using [test mode](https://github.com/Macjutsu/super/wiki/Testing-And-Validation), you can simulate being past the maximum soft count deadline by specifying a value of "0":  
 `--deadline-count-soft=0`
 
-__Soft count deadline dialog__
-![Soft count deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/SoftCountDialog.png)
+__The count deadline update dialog__
+
+![The count deadline update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Count-Deadline-Update-Dialog.png)
+
+__The soft count deadline dialog__
+
+![The soft count deadline dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Count-Deadline-Soft-Dialog.png)
 
 ## Hard Count Deadline
 
@@ -67,15 +69,21 @@ If you also use the `--deadline-count-focus` option then it's deadline count mus
 When using [test mode](https://github.com/Macjutsu/super/wiki/Testing-And-Validation), you can simulate being past the maximum hard count deadline by specifying a value of "0":  
 `--deadline-count-hard=0`
 
-__Hard count deadline notification__
-![Hard count deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardCountNotification.png)
+__The count deadline update dialog__
+
+![The count deadline update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Count-Deadline-Update-Dialog.png)
+
+__The hard count deadline restart notification__
+
+![The hard count deadline restart notification](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Count-Deadline-Hard-Notifiction.png)
 
 ## Apple Silicon User Authentication
 
-On Mac computers with Apple silicon, [if user authentication credentials are needed](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials), then the user is prompted for their local password even if a soft or hard count deadline has passed.
+For computers with Apple silicon, [saved local authentication](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials) or [saved MDM authentication](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials) is required to enforce deadline workflows that target macOS updates or upgrades. Therefore, if you do not specify a saved authentication option, and the workflow target is a macOS updates or upgrade, then the user is prompted for their local password even if a soft or hard date deadline has passed.
 
-__Count deadline user authentication dialog__
-![Count deadline user authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthCountDialog.png)
+__The count deadline authentication dialog__
+
+![The count deadline authentication dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Count-Deadline-Authentication-Dialog.png)
 
 ## Restart All Deadline Counters
 

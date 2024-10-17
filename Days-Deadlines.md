@@ -2,8 +2,7 @@ If there is no actively logged in user (the system is at the login window) then 
 
 Days deadlines allow you to specify the maximum number of days after that the user is allowed to defer after the "zero day". As a default, the zero day is automatically set [but it can be overridden via the `--workflow-zero-date-manual` option](https://github.com/Macjutsu/super/wiki/Alternate-Workflows). You can set multiple days deadlines with one of each type; focus, soft, and hard.
 
-__Days deadline dialog__
-![Days deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/DaysDateDialog.png)
+Also, because the day deadline options do not specify a time of day for the deadline, [the `--schedule-workflow-active` option](https://github.com/Macjutsu/super/wiki/Workflow-Schedule-Behavior#schedule-workflow-active) can be used to ensure the deadline falls within your specified times.
 
 ## Focus Days Deadline
 
@@ -45,8 +44,13 @@ When used along with the `--deadline-days-focus` or `--deadline-days-hard` optio
 When using [test mode](https://github.com/Macjutsu/super/wiki/Testing-And-Validation), you can simulate being past the maximum soft days deadline by specifying a value of "0":  
 `--deadline-days-soft=0`
 
-__Soft days deadline dialog__
-![Soft days deadline dialog](https://github.com/Macjutsu/super/blob/main/Images/SoftDaysDialog.png)
+__The days/date deadline update dialog__
+
+![The days/date deadline update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Days-Date-Deadline-Update-Dialog.png)
+
+__The soft days/date deadline dialog__
+
+![The soft days/date deadline dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Days-Date-Deadline-Soft-Dialog.png)
 
 ## Hard Days Deadline
 
@@ -67,15 +71,21 @@ When used along with the `--deadline-days-focus` or `--deadline-days-soft` optio
 When using [test mode](https://github.com/Macjutsu/super/wiki/Testing-And-Validation), you can simulate being past the maximum hard days deadline by specifying a value of "0":  
 `--deadline-days-hard=0`
 
-__Hard days deadline notification__
-![Hard days deadline notification](https://github.com/Macjutsu/super/blob/main/Images/HardDaysNotification.png)
+__The days/date deadline update dialog__
+
+![The days/date deadline update dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Days-Date-Deadline-Update-Dialog.png)
+
+__The hard days/date deadline restart notification__
+
+![The hard days/date deadline restart notification](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Days-Date-Deadline-Hard-Notifiction.png)
 
 ## Apple Silicon User Authentication
 
-On Mac computers with Apple silicon, [if user authentication credentials are needed](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials), then the user is prompted for their local password even if a soft or hard days deadline has passed.
+For computers with Apple silicon, [saved local authentication](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Local-Credentials) or [saved MDM authentication](https://github.com/Macjutsu/super/wiki/Apple-Silicon-Jamf-Pro-API-Credentials) is required to enforce deadline workflows that target macOS updates or upgrades. Therefore, if you do not specify a saved authentication option, and the workflow target is a macOS updates or upgrade, then the user is prompted for their local password even if a soft or hard date deadline has passed.
 
-__Days deadline user authentication dialog__
-![Days deadline user authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthDaysDialog.png)
+__The days/date deadline authentication dialog__
+
+![The days/date deadline authentication dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Days-Date-Deadline-Authentication-Dialog.png)
 
 ## Restart All Days Deadlines
 

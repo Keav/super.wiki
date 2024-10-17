@@ -20,28 +20,77 @@ Again, using this option overrides the default interactive dialog behavior of ne
 
 Each dialog type has unique behavior when the timeout expires. Also, if possible (given other display options) the countdown of the timeout is displayed in dialogs. See the other timeout options documented later on this page for further details.
 
-## Restart or Defer Dialog Timeout
+## User Authentication Dialog Timeout
 
-Sets an automatic timeout for the restart or defer dialog in seconds.
+On Mac computers with Apple Silicon, the number of seconds to wait for the user to successfully authenticate when presented with the user authenticated dialog.
 
 __Command option example:__  
-`--dialog-timeout-restart-or-defer=600`
+`--dialog-timeout-user-auth=600`
 
 __Command option disable example:__  
-`--dialog-timeout-restart-or-defer=X`
+`--dialog-timeout-user-auth=X`
 
 __Configuration profile example:__  
-`<key>DialogTimeoutRestartOrDefer</key>`  
+`<key>DialogTimeoutUserAuth</key>`  
 `<string>600</string>`
 
-Using this option overrides both the default interactive dialog behavior of never timing out and the `--dialog-timeout-default` option. Timeouts less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly. Also, if a [days](https://github.com/Macjutsu/super/wiki/Days-Deadlines) or [date](https://github.com/Macjutsu/super/wiki/Date-Deadlines) deadline is soon then any dialog timeout option times above 120 seconds (2 minutes) are reduced to 120 seconds. Additionally, note that [the `--test-mode` option](https://github.com/Macjutsu/super/wiki/Testing-And-Validation) will temporary override this timeout.
+Using this option overrides both the default user authentication dialog behavior of never timing out and the `--dialog-timeout-default` option. Timeouts less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly. Also, if a [days](https://github.com/Macjutsu/super/wiki/Days-Deadlines) or [date](https://github.com/Macjutsu/super/wiki/Date-Deadlines) deadline is soon then any dialog timeout option times above 120 seconds (2 minutes) are reduced to 120 seconds. Additionally, note that [the `--test-mode` option](https://github.com/Macjutsu/super/wiki/Testing-And-Validation) will temporary override this timeout.
 
-If the restart or defer dialog timeout expires then the "Defer" button is automatically selected. This also increments the counter of any `--deadline-count-soft` or `--deadline-count-hard` [count deadlines](https://github.com/Macjutsu/super/wiki/Count-Deadlines).
+If the user doesn't authenticate the macOS update/upgrade within this timeout then the workflow exits and tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Options#error-deferral-timer).
+
+If you are also using any `--display-accessory-*` option, a limitation of IBM Notifier prevents the timeout countdown from being displayed in the user authentication dialog. However, the timeout still expires in the specified time.
+
+__The dialog timeout in a user authentication dialog__
+
+![The dialog timeout in a user authentication dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Timeout-User-Authentication-Dialog.png)
+
+## User Choice Dialog Timeout
+
+Sets an automatic timeout for the user choice (restart/install or defer) dialog in seconds.
+
+__Command option example:__  
+`--dialog-timeout-user-choice=600`
+
+__Command option disable example:__  
+`--dialog-timeout-user-choice=X`
+
+__Configuration profile example:__  
+`<key>DialogTimeoutUserChoice</key>`  
+`<string>600</string>`
+
+Using this option overrides both the default user choice dialog behavior of never timing out and the `--dialog-timeout-default` option. Timeouts less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly. Also, if a [days](https://github.com/Macjutsu/super/wiki/Days-Deadlines) or [date](https://github.com/Macjutsu/super/wiki/Date-Deadlines) deadline is soon then any dialog timeout option times above 120 seconds (2 minutes) are reduced to 120 seconds. Additionally, note that [the `--test-mode` option](https://github.com/Macjutsu/super/wiki/Testing-And-Validation) will temporary override this timeout.
+
+If the user choice dialog timeout expires then then the dialog is automatically deferred. This also increments the counter of any `--deadline-count-soft` or `--deadline-count-hard` [count deadlines](https://github.com/Macjutsu/super/wiki/Count-Deadlines).
 
 If you are also using the `--deferral-timer-menu` and`--display-accessory-*` options, a limitation of IBM Notifier prevents the timeout countdown from being displayed in the restart or defer dialog. However, the timeout still expires in the specified time.
 
-__Defer dialog with a display timeout__
-![Defer dialog with a display timeout](https://github.com/Macjutsu/super/blob/main/Images/TimeoutDefer.png)
+__The dialog timeout in a user choice dialog__
+
+![The dialog timeout in a user choice dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Timeout-User-Choice-Dialog.png)
+
+## User Scheduled Install User Choice Dialog Timeout
+
+Sets an automatic timeout for the scheduled install user choice dialog in seconds.
+
+__Command option example:__  
+`--dialog-timeout-user-schedule=600`
+
+__Command option disable example:__  
+`--dialog-timeout-user-schedule=X`
+
+__Configuration profile example:__  
+`<key>DialogTimeoutUserSchedule</key>`  
+`<string>600</string>`
+
+Using this option overrides both the default scheduled install user choice dialog behavior of never timing out and the `--dialog-timeout-default` option. Timeouts less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly. Also, if a [days](https://github.com/Macjutsu/super/wiki/Days-Deadlines) or [date](https://github.com/Macjutsu/super/wiki/Date-Deadlines) deadline is soon then any dialog timeout option times above 120 seconds (2 minutes) are reduced to 120 seconds. Additionally, note that [the `--test-mode` option](https://github.com/Macjutsu/super/wiki/Testing-And-Validation) will temporary override this timeout.
+
+If the user scheduled install dialog timeout expires then the dialog is automatically deferred. This also increments the counter of any `--deadline-count-soft` or `--deadline-count-hard` [count deadlines](https://github.com/Macjutsu/super/wiki/Count-Deadlines).
+
+The countdown of the timeout is always displayed in the scheduled install user choice dialog.
+
+__The dialog timeout in a scheduled install user choice dialog__
+
+![The dialog timeout in a scheduled install user choice dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Timeout-Scheduled-Install-User-Choice-Dialog.png)
 
 ## Soft Deadline Dialog Timeout
 
@@ -63,31 +112,9 @@ If the soft dialog timeout expires then the "Restart" button is automatically se
 
 The countdown of the timeout is always displayed in the soft deadline restart dialog.
 
-__Soft deadline dialog with a display timeout__
-![Soft deadline dialog with a display timeout](https://github.com/Macjutsu/super/blob/main/Images/TimeoutSoft.png)
+__The dialog timeout in a soft deadline dialog__
 
-## User Authentication Dialog Timeout
-
-On Mac computers with Apple Silicon, the number of seconds to wait for the user to successfully authenticate when presented with the user authenticated dialog.
-
-__Command option example:__  
-`--dialog-timeout-user-auth=600`
-
-__Command option disable example:__  
-`--dialog-timeout-user-auth=X`
-
-__Configuration profile example:__  
-`<key>DialogTimeoutUserAuth</key>`  
-`<string>600</string>`
-
-Using this option overrides both the default interactive dialog behavior of never timing out and the `--dialog-timeout-default` option. Timeouts less than 60 seconds or more than 86400 seconds (1 day) are rounded accordingly. Also, if a [days](https://github.com/Macjutsu/super/wiki/Days-Deadlines) or [date](https://github.com/Macjutsu/super/wiki/Date-Deadlines) deadline is soon then any dialog timeout option times above 120 seconds (2 minutes) are reduced to 120 seconds. Additionally, note that [the `--test-mode` option](https://github.com/Macjutsu/super/wiki/Testing-And-Validation) will temporary override this timeout.
-
-If the user doesn't authenticate the macOS update/upgrade within this timeout then the workflow exits and tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Options#error-deferral-timer).
-
-If you are also using any `--display-accessory-*` option, a limitation of IBM Notifier prevents the timeout countdown from being displayed in the user authentication dialog. However, the timeout still expires in the specified time.
-
-__User authentication dialog__
-![User authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthDefaultDialog.png)
+![The dialog timeout in a soft deadline dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Timeout-Soft-Deadline-Dialog.png)
 
 ## Insufficient Storage Dialog Timeout
 
@@ -109,8 +136,9 @@ If the user is unable to make enough free storage space available before the tim
 
 The countdown of the timeout is always displayed in the insufficient storage dialog.
 
-__Insufficient storage dialog__
-![Insufficient storage dialog](https://github.com/Macjutsu/super/blob/main/Images/InsufficientStorageNotification.png)
+__The dialog timeout in an insufficient storage dialog__
+
+![The dialog timeout in an insufficient storage dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Timeout-Insufficient-Storage-Dialog.png)
 
 ## Power Required Dialog Timeout
 
@@ -132,8 +160,9 @@ If the user is unable to attach the Mac to a power adapter before the timeout th
 
 The countdown of the timeout is always displayed in the power required dialog.
 
-__Power required dialog__
-![Power required dialog](https://github.com/Macjutsu/super/blob/main/Images/InsufficientPowerNotification.png)
+__The dialog timeout in a power required dialog__
+
+![The dialog timeout in a power required dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Timeout-Power-Required-Dialog.png)
 
 ## Delete All Dialog Timeouts
 

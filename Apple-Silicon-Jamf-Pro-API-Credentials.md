@@ -42,13 +42,13 @@ __Jamf Pro Policy Script Parameters example:__
 
 In addition to specifying a Jamf Pro API authentication option, you must also set appropriate Jamf Pro privileges to allow the saved credentials to start the MDM managed update workflow.
 
-Starting with Jamf Pro 10.48, you have the option to enable [the new "beta" managed macOS update feature](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Updating_macOS_Groups_Using_Beta_Managed_Software_Updates.html). In addition to providing a new Jamf Pro interface for managed macOS updates, this feature also introduced a new Jamf Pro API endpoint. Although `super` can automatically detect if you have this new feature enabled in Jamf Pro, it requires dramatically different API permissions than the legacy API endpoint.
+Starting with Jamf Pro 10.48, you have the option to enable [the new managed software updates feature](https://learn.jamf.com/en-US/bundle/jamf-pro-documentation-current/page/Updating_macOS_Groups_Using_Beta_Managed_Software_Updates.html). In addition to providing a new Jamf Pro interface for managed macOS updates, this feature also introduced a new Jamf Pro API endpoint. Although `super` can automatically detect if you have this new feature enabled in Jamf Pro, it requires dramatically different API permissions than the legacy API endpoint.
 
-### Jamf Pro 10.48+ "Beta" macOS Managed Updates Privileges
+### Jamf Pro 10.48+ New Managed Software Updates Privileges
 
 As covered previously on this page, Jamf Pro supports two different API authentication mechanisms, as such the names of the required privileges are slightly different between the two mechanisms.
 
-__New "beta" managed update privileges when authenticating via API roles and clients:__
+__New managed software updates privileges when authenticating via API roles and clients:__
 
 * Read Computers
 * Create Managed Software Updates
@@ -57,9 +57,9 @@ __New "beta" managed update privileges when authenticating via API roles and cli
 * Send Computer Remote Command to Download and Install OS X Update
 * Send Mobile Device Remote Command to Download and Install iOS Update
 
-![New "beta" managed update API role privileges](https://github.com/Macjutsu/super/blob/main/ImagesV4/JamfProPrivilegesNew.png)
+![New managed software updates privileges](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Jamf-Pro-New-Privileges.png)
 
-__New "beta" managed update privileges when authenticating via account and password:__
+__New managed software updates privileges when authenticating via account and password:__
 
 * Jamf Pro Server Objects > Computers > Read
 * Jamf Pro Server Objects > Managed Software Updates > Create & Read
@@ -67,11 +67,11 @@ __New "beta" managed update privileges when authenticating via account and passw
 * Jamf Pro Server Actions > Send Computer Remote Command to Download and Install macOS Update
 * Jamf Pro Server Actions > Send Mobile Device Remote Command to Download and Install iOS Update
 
-### Jamf Pro Legacy macOS Managed Updates Privileges
+### Jamf Pro Legacy Managed Software Updates Privileges
 
 As covered previously on this page, Jamf Pro supports two different API authentication mechanisms, as such the names of the required privileges are slightly different between the two mechanisms.
 
-__Legacy managed update privileges when authenticating via API roles and clients:__
+__Legacy managed software updates privileges when authenticating via API roles and clients:__
 
 * Create Computers
 * Create Managed Software Updates
@@ -79,9 +79,9 @@ __Legacy managed update privileges when authenticating via API roles and clients
 * Update Managed Software Updates
 * Send Computer Remote Command to Download and Install OS X Update
 
-![Legacy managed update API role privileges](https://github.com/Macjutsu/super/blob/main/ImagesV4/JamfProPrivilegesLegacy.png)
+![Legacy managed software updates privileges](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Jamf-Pro-Legacy-Privileges.png)
 
-__Legacy managed update privileges when authenticating via account and password:__
+__Legacy managed software updates privileges when authenticating via account and password:__
 
 * Jamf Pro Server Objects > Computers > Create
 * __Jamf Pro 10.47+: Jamf Pro Server Objects > Managed Software Updates > Create, Read, Update__
@@ -131,8 +131,9 @@ __Configuration profile example:__
 `<key>AuthMDMFailoverToUser</key>`  
 `<string>NOSERVICE,INSTALLNOW,BOOTSTRAP</string>`
 
-__User authentication dialog__
-![User authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthDefaultDialog.png)
+__The user authentication dialog__
+
+![The user authentication dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/User-Authentication-Dialog.png)
 
 You can use any combination of the following user authentication MDM failover types:
 

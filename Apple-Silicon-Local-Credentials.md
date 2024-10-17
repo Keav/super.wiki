@@ -24,9 +24,9 @@ With this option enabled, when a macOS update or upgrade workflow is about to re
 
 Assuming the saved password remains valid, the user will not be prompted for authentication during future macOS update or upgrade workflows. __Because the user's password is stored in their own login keychain, this method is by far the safest approach to provide automatic authentication for `super` workflows.__ If the user's local password has changed or is otherwise found to be invalid, `super` will prompt the user again to save a new password.
 
-__Apple silicon user authentication dialog__
+__The user authentication dialog__
 
-![User authentication dialog](https://github.com/Macjutsu/super/blob/main/Images/UserAuthExample.png)
+![The user authentication dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/User-Authentication-Dialog.png)
 
 ## Authenticate via Existing Local Account
 

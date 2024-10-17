@@ -18,8 +18,9 @@ When `super` is in test mode, it does not check for software updates or upgrades
 
 Because the test mode workflow does not actually check for available updates or upgrades, all macOS version numbers displayed in test mode are based on the current macOS version of the system.
 
-__Test mode via Terminal__
-![Test mode via Terminal](https://github.com/Macjutsu/super/blob/main/Images/TestModeTerminal.png)
+__Using `super` in test mode__
+
+![Using `super` in test mode](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Example-Getting-Started.png)
 
 ### Changing Test Mode Behavior
 
@@ -63,8 +64,9 @@ As a default the `super` workflow remains paused and the dialog remains open unt
 
 If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient free storage space then the `super` workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior#error-deferral-timer).
 
-__Insufficient storage dialog__
-![Insufficient storage dialog](https://github.com/Macjutsu/super/blob/main/Images/InsufficientStorageNotification.png)
+__The insufficient storage dialog__
+
+![The insufficient storage dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Insufficient-Storage-Dialog.png)
 
 ### Free Storage Space Testing Overrides
 
@@ -100,8 +102,9 @@ As a default the `super` workflow remains paused and the dialog remains open unt
 
 If this workflow pause times out or there is no currently logged in user when `super` initially detects that there is insufficient battery power then the workflow exits and automatically tries again later based on the [error deferral timer](https://github.com/Macjutsu/super/wiki/Deferral-Behavior#error-deferral-timer).
 
-__Power required dialog__
-![Power required dialog](https://github.com/Macjutsu/super/blob/main/Images/InsufficientPowerNotification.png)
+__The power required dialog__
+
+![The power required dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Power-Required-Dialog.png)
 
 ### Battery Level Testing Override
 

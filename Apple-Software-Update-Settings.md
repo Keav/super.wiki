@@ -8,9 +8,9 @@ To manage automatic Apple software update settings via MDM deploy a configuratio
 
 The `super` repository contains a complete [example MDM configuration profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Recommended-Apple-Software-Update-Settings.mobileconfig) with the suggested automatic Apple software update settings.
 
-__Software update configuration profile in Jamf Pro__
+__A software update configuration profile in Jamf Pro__
 
-![Software update configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Images/SoftwareUpdateConfigProfileJamf.png)
+![A software update configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Jamf-Pro-Software-Update-Profile.png)
 
 ## Disable Software Update Notifications
 
@@ -20,8 +20,9 @@ To disable automatic Apple software update notifications via MDM you deploy a co
 
 The `super` repository contains a complete [example MDM configuration profile](https://github.com/Macjutsu/super/blob/main/Example-MDM/Apple-Software-Update-Disable-Notifications.mobileconfig) to disable automatic Apple software update notifications.
 
-__Software update notifications configuration profile in Jamf Pro__
+__A software update notifications configuration profile in Jamf Pro__
 
-![Software update notifications configuration profile in Jamf Pro 1](https://github.com/Macjutsu/super/blob/main/Images/SoftwareUpdateNotifcationsConfigProfileJamf1.png)
+![A software update notifications configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Jamf-Pro-Software-Update-Notifications1-Profile.png)
 
-![Software update notifications configuration profile in Jamf Pro 2](https://github.com/Macjutsu/super/blob/main/Images/SoftwareUpdateNotifcationsConfigProfileJamf2.png)
+![A software update notifications configuration profile in Jamf Pro](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Jamf-Pro-Software-Update-Notifications2-Profile.png)
+
