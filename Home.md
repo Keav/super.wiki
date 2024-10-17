@@ -36,7 +36,7 @@ S.U.P.E.R.M.A.N. (or just `super`) is an open source script that provides admini
 
 ## Screenshots
 
-__The `super` macOS update dialog with multiple customizations
+__The `super` macOS update dialog with multiple customizations__
 
 ![The `super` macOS update dialog with multiple customizations](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Example-macOS-Update-Dialog.png)
 
