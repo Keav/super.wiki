@@ -98,7 +98,11 @@ Again, example `super` logs of successful workflow results can be [found here](h
 
 ### mdmclient-list.log
 
-Results of the last `/usr/libexec/mdmclient AvailableOSUpdates` command which generates structured JSON and XML text of all available Apple software updates including full macOS installers and security updates that are not otherwise exposed via the `softwareupdate` command.
+Results of the last `/usr/libexec/mdmclient AvailableOSUpdates` command which generates structured JSON and XML text of all available Apple software updates including full macOS installers and security updates that are not otherwise exposed via the `softwareupdate` command. Also included in these results are the expected dates of availability for any deferred software updates or upgrades due to a restrictions configuration profile.
+
+In other words, if the `mdmclient` results show that a software update or upgrade is deferred, and `super` detects that the system has an installed configuration profile with deferral restrictions, then the update or upgrade is not targeted. The discovery of any deferred items is always reported to the standard super.log.
+
+In other words, if the `mdmclient` reports that a software update or upgrade is deferred, then `super` respects that deferral and does not target that item.
 
 This is one of the few log files that does not maintain a history, as it only shows the most recent list of available Apple software updates.
 
