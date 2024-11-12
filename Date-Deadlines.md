@@ -15,7 +15,7 @@ __Command option disable example:__
 `--deadline-date-focus=X`
 
 __Configuration profile example:__  
-`<key>FocusDate</key>`  
+`<key>DeadlineFocusDate</key>`  
 `<string>2024-10-17:14:00</string>`
 
 At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--deadline-date-soft` or `--deadline-date-hard` options, logically the `--deadline-date-focus` value must always be the earliest in time. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Count-Deadlines) or [days deadlines](https://github.com/Macjutsu/super/wiki/Days-Deadlines) that have passed can override the focus date deadline.
@@ -36,7 +36,7 @@ __Command option disable example:__
 `--deadline-date-soft=X`
 
 __Configuration profile example:__  
-`<key>SoftDate</key>`  
+`<key>DeadlineSoftDate</key>`  
 `<string>2024-10-17:14:00</string>`
 
 At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--deadline-date-focus` or `--deadline-date-hard` options, logically the `--deadline-date-soft` value must always be after the `--deadline-date-focus` in time but before the `--deadline-date-hard` in time. Also, other maximum [count deadlines](https://github.com/Macjutsu/super/wiki/Count-Deadlines) or [days deadlines](https://github.com/Macjutsu/super/wiki/Days-Deadlines) that have passed can override the soft date deadline.
@@ -65,7 +65,7 @@ __Command option disable example:__
 `--deadline-date-hard=X`
 
 __Configuration profile example:__  
-`<key>HardDate</key>`  
+`<key>DeadlineHardDate</key>`  
 `<string>2024-10-17:14:00</string>`
 
 At a minimum, you must always specify "year-month-day". Hours are represented by a 24-hour clock, and any non-specified hours or minutes are rounded to "00". When used along with the `--deadline-date-focus` or `--deadline-date-soft` options, the  
