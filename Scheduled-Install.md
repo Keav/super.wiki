@@ -74,11 +74,11 @@ __The scheduled install button in an update dialog__
 
 __The scheduled install user choice dialog__
 
-![The scheduled install user choice dialog](https://github.com/Macjutsu/super/blob/main/Scheduled-Install-User-Choice-Dialog.png)
+![The scheduled install user choice dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Scheduled-Install-User-Choice-Dialog.png)
 
 __The scheduled install user choice with a deadline dialog__
 
-![The scheduled install user choice with a deadline dialog](https://github.com/Macjutsu/super/blob/main/Scheduled-Install-User-Choice-Deadline-Dialog.png)
+![The scheduled install user choice with a deadline dialog](https://github.com/Macjutsu/super/blob/main/Example-Screenshots/Scheduled-Install-User-Choice-Deadline-Dialog.png)
 
 __The scheduled install user choice reminder dialog__
 
