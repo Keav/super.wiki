@@ -182,7 +182,7 @@ In addition to the [display timeout options](https://github.com/Macjutsu/super/w
 
 The `super` workflow leverages a variety of timeouts in order to detect and handle workflow failures. For example, `super` "watches" the output of `softwareupdate` command line tool (via the asu-workflow.log) while it performs a macOS update task. If `softwareupdate` stops responding after a certain timeout, it's assumed that `softwareupdate` has hung or crashed and that the `super` workflow should try again later.
 
-The original values for these timeouts are set based on significant testing but it's simply impossible to predict how long a workflow should take on every possible system and network combination. In some cases these values can be too aggressive givent the performance of your local system and network speed.
+The original values for these timeouts are set based on significant testing but it's simply impossible to predict how long a workflow should take on every possible system and network combination. In some cases these values can be too aggressive given the performance of your local system and network speed.
 
 __It's important to understand that while you can adjust these workflow timeouts, the timeouts themselves do not directly affect the success of any sub-process. These timeouts only adjust the amount of time `super` is waiting for a sub-process or the system to return results. If the underlying mechanism that `super` is waiting for has crashed or hung, increasing these timeouts simply increases the amount of time it takes for `super` to detect the issue.__
 
