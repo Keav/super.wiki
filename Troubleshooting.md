@@ -180,7 +180,7 @@ Interesting events in the mdmWorkflow.log include;
 
 In addition to the [display timeout options](https://github.com/Macjutsu/super/wiki/Display-Behavior) and the [testing and validation timeout options](https://github.com/Macjutsu/super/wiki/Testing-And-Validation), there are internal workflow error timeouts that can be manually adjusted in the `super` script itself.
 
-The `super` workflow leverages a variety of timeouts in order to detect and handle workflow failures. For example, `super` "watches" the output of `softwareupdate` command line tool (via the asu-workflow.log) while it performs a macOS update task. If `softwareupdate` stops responding after a certain timeout, it's assumed that `softwareupdate` has hung or crashed and that the `super` workflow should try again later.
+The `super` workflow leverages a variety of timeouts in order to detect and handle workflow failures. For example, `super` "watches" the output of `softwareupdate` command line tool (via the msu-workflow.log) while it performs a macOS update task. If `softwareupdate` stops responding after a certain timeout, it's assumed that `softwareupdate` has hung or crashed and that the `super` workflow should try again later.
 
 The original values for these timeouts are set based on significant testing but it's simply impossible to predict how long a workflow should take on every possible system and network combination. In some cases these values can be too aggressive given the performance of your local system and network speed.
 
@@ -191,10 +191,10 @@ Workflow timeouts that can be manually adjusted in the `super` script include;
 `TIMEOUT_START_SECONDS=120`
 
 - The number of seconds to timeout the `softwareupdate` macOS download/prepare workflow if no progress is reported:  
-`TIMEOUT_ASU_SYSTEM_SECONDS=1200`
+`TIMEOUT_MSU_SYSTEM_SECONDS=1200`
 
 - The number of seconds to timeout the `softwareupdate` non-system update workflow if no progress is reported:  
-`TIMEOUT_NON_SYSTEM_ASU_SECONDS=600`
+`TIMEOUT_NON_SYSTEM_MSU_SECONDS=600`
 
 - The number of seconds to timeout the `mist-cli` macOS installer download workflow if no progress is reported:  
 `TIMEOUT_INSTALLER_DOWNLOAD_SECONDS=300`
